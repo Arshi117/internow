@@ -21,7 +21,7 @@ Facts only, each with its source; what is not known yet goes under Unknowns. Rul
 - language: owned by [document-governance.md](document-governance.md); commits and branches: owned by [planning.md](planning.md); base branch `main`
 
 ## Delivery
-- remote: none (source: repo tree 2026-12-16)
+- remote: `origin` = https://github.com/Arshi117/internow, public, `main` tracks `origin/main` (source: owner's request, created with gh, 2026-12-16, INT-01)
 - license, CI, release, deploy: none yet (source: repo tree 2026-12-16)
 
 ## Skill applicability

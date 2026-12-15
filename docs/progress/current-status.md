@@ -6,7 +6,7 @@ This records only the present, not history: at the end of a task, rewrite the af
 
 ## Where we are
 
-- Project home set up (INT-01): agent rules, docs folders, task IDs and the doc check. No intent doc, no stack, no app code, no remote.
+- Project home set up (INT-01): agent rules, docs folders, task IDs and the doc check. Remote: public GitHub repo https://github.com/Arshi117/internow (`origin`). No intent doc, no stack, no app code.
 
 ## Waiting on you
 
