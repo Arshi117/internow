@@ -28,7 +28,7 @@ This file holds only red lines and routes. Every detailed rule has one owner bel
 | Creating, moving or superseding a document; two documents disagree | [document-governance.md](docs/agents/document-governance.md) | decisions end up in chat or the wrong folder; two docs give two answers |
 | Continuing work or finding history | [current status](docs/progress/current-status.md), then `python3 scripts/task_id.py list` | work restarts from guesses or old chat |
 | New idea, intent, product, architecture, experiment, prompt, git undo or rule file work | the matching team skill: `.claude/skills/team-*/` (Claude Code), `.agents/skills/team-*/` (Codex); other agents read its `SKILL.md` as a doc | the team's process is skipped |
-| Product, design or code work | `docs/intent/`, then `docs/product/` (none yet) | an unconfirmed guess or a broken promise gets built |
+| Product, design or code work | the phase order in [planning.md](docs/agents/planning.md), then `docs/research/`, `docs/intent/`, `docs/product/` (none yet) | an unconfirmed guess or a broken promise gets built |
 | Choosing a language, framework, platform or service | `docs/architecture/` (none yet) | an accepted decision is silently reversed |
 
 Before saying anything is checked, run `python3 scripts/check.py`.

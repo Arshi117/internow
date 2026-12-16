@@ -9,3 +9,4 @@ Claim a new ID with `python3 scripts/task_id.py claim --title … --slug …` ([
 | INT-02 | Team workflow and team skills | `claude/int-02-team-workflow` | Arshi117 | 2026-12-16 | done |
 | INT-03 | Record GitHub protections | `claude/int-03-github-protections` | Arshi117 | 2026-12-16 | done |
 | INT-04 | Codex support for team skills | `claude/int-04-codex-skills` | Arshi117 | 2026-12-16 | done |
+| INT-05 | Project phases, research first | `claude/int-05-project-phases` | Arshi117 | 2026-12-16 | done |

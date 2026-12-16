@@ -1,6 +1,22 @@
 # Planning
 
-How a task runs: its ID, branch, pull request, commits, progress record and the current-status snapshot. AGENTS.md links here for any task work. Who may decide what is in [team.md](team.md).
+The order of project phases, and how a task runs: its ID, branch, pull request, commits, progress record and the current-status snapshot. AGENTS.md links here for any task work. Who may decide what is in [team.md](team.md).
+
+## Project phases
+
+The project moves through these phases in order. Each phase is one or more tasks and ends in a document reviewed as a draft pull request ([draft review](document-governance.md)); the next phase starts only once that document is confirmed or approved by its decider ([team.md](team.md)).
+
+| Phase | Output | Team skill | Moves on when |
+|---|---|---|---|
+| 1. Product research: market, competitors, target users, the problem worth solving | `docs/research/` | none | the team has read the findings |
+| 2. Requirements | `docs/intent/`, R-items | team-clarify-intent | the decider confirms the R-items |
+| 3. Product decisions: promise, non-goals, screens and their states | `docs/product/`, P-items | team-product-design | the decider approves |
+| 4. Architecture: platform, framework, data, services, modules | `docs/architecture/`, A-items | team-system-architecture | the decider approves |
+| 5. Scaffold and build: set up the accepted stack, add its checks to `scripts/check.py`, then one feature per task | code, progress records | none | checks pass and the author says done |
+| 6. Verify: evidence that features work as the requirements say | `docs/evidence/` | none | evidence covers the requirements |
+
+- A question only an experiment can settle, in any phase, goes to team-prototype first; its conclusion goes in `docs/architecture/`.
+- When a later phase shows an earlier document is wrong, revise that document as a new version that keeps its IDs, then continue from there.
 
 ## Task IDs and commits
 
