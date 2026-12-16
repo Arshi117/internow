@@ -7,3 +7,4 @@ Claim a new ID with `python3 scripts/task_id.py claim --title … --slug …` ([
 |---|---|---|---|---|---|
 | INT-01 | Project init (init-project) | `main` | Arshi117 | 2026-12-16 | done |
 | INT-02 | Team workflow and team skills | `claude/int-02-team-workflow` | Arshi117 | 2026-12-16 | done |
+| INT-03 | Record GitHub protections | `claude/int-03-github-protections` | Arshi117 | 2026-12-16 | done |
