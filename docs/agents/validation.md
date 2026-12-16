@@ -35,6 +35,14 @@ Each check is listed as: name, command, what it proves, when to run it.
 - Does not prove: behaviour against GitHub itself, such as tag protection rules.
 - Run: after changing `scripts/task_id.py`.
 
+### skills-sync
+
+- Command: `python3 scripts/sync_skills.py --check` (exit 0 = pass)
+- Proves: `.agents/skills/` (read by Codex) holds exactly the files of `.claude/skills/` (read by Claude Code), with the same content apart from line endings.
+- Does not prove: that Codex or Claude Code loads the skills; that is the tools' behaviour, per their docs.
+- Fix a failure: run `python3 scripts/sync_skills.py` and commit both folders. Never edit `.agents/skills/` by hand.
+- Run: after changing anything in `.claude/skills/`.
+
 ## Not yet
 
 - Build, format, type and test checks: there is no app code (source: repo tree, 2026-12-16). Added when the stack is accepted in `docs/architecture/`.

@@ -23,5 +23,6 @@ Who decides what, and how a decision is recorded so every member and every agent
 
 ## Tools
 
-- Claude Code loads the team skills in `.claude/skills/team-*/`. Other agents (Cursor, Codex and the like) read the same `SKILL.md` files through the AGENTS.md routes.
+- Claude Code loads the team skills from `.claude/skills/`. Codex reads AGENTS.md and loads the same skills from `.agents/skills/`, an exact copy; invoke one with `$team-…` or `/skills`. Other agents read the `SKILL.md` files through the AGENTS.md routes.
+- `.claude/skills/` is the source: edit skills there only, then run `python3 scripts/sync_skills.py`. `scripts/check.py` fails while `.agents/skills/` differs (source: Arshi117, 2026-12-16, INT-04).
 - A member's personal skills and global agent rules do not bind the others. Anything the team relies on lives in this repo.

@@ -23,6 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CHECKS = [
     ("document-authority", [sys.executable, "scripts/verify_ai_document_authority.py"]),
     ("task-id", [sys.executable, "scripts/test_task_id.py"]),
+    ("skills-sync", [sys.executable, "scripts/sync_skills.py", "--check"]),
 ]
 
 

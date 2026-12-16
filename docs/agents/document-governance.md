@@ -64,7 +64,7 @@ Requirement items use stable IDs `R-01`, `R-02`, … Never renumber or reuse an 
 A member-facing document is reviewed as a draft pull request, so every member can read it and comment line by line on GitHub.
 
 - Covers: creating or changing a member-facing document in `docs/intent/`, `docs/product/`, `docs/plans/` or `docs/research/`, or any other document under `docs/` written for members.
-- Does not cover: progress records and `current-status.md` (rules in [planning.md](planning.md)), `docs/plans/task-index.md` (generated), agent-facing docs (`AGENTS.md`, `docs/agents/`, `.claude/skills/`, folder READMEs) and code.
+- Does not cover: progress records and `current-status.md` (rules in [planning.md](planning.md)), `docs/plans/task-index.md` (generated), agent-facing docs (`AGENTS.md`, `docs/agents/`, `.claude/skills/` and its copy `.agents/skills/`, folder READMEs) and code.
 - Steps:
   1. Write the draft in the task branch under its final name in `docs/`, with `State: draft` at its top. Commit, push, and open a draft pull request (or add it to the task's open one). Give the requester the pull request link and, for a change, the sections that changed.
   2. Revise in the same branch while the requester asks for changes in chat or members comment on GitHub; push each revision.
