@@ -1,7 +1,7 @@
 # INT-02 · Team workflow and team skills
 
 - Date: 2026-12-16
-- Status: in progress
+- Status: done
 
 ## What was done
 
@@ -17,6 +17,8 @@
 - Arshi117, 2026-12-16: four members, no roles yet; "自己可以PR自己的branch，不用其它人同意"; approvals recorded on GitHub ("可以"); `main` only through pull requests ("可以"); current status updated at merge; commands written for every OS ("可以").
 - Arshi117, 2026-12-16: task numbers must stay in order ("编号不连续肯定不行"); chose tag claims ("用标签占号").
 - Arshi117, 2026-12-16: all repo text in English (chosen on the question card).
+- Arshi117, 2026-12-16: pushing the tags and branch and opening the draft pull request ("推送并开 PR").
+- Arshi117, 2026-12-16, sign-off: "INT-02 完成".
 - Draft review as draft pull requests: proposed by the agent; Arshi117 asked what it meant and did not choose. Applied as the default; open below.
 
 ## Problems met
@@ -34,15 +36,15 @@
 ## Evidence / checks
 
 - `python3 scripts/check.py`: document-authority and task-id both pass.
-- Not run: a claim against GitHub itself; the `int-01` and `int-02` tags are not pushed yet.
+- Tags `int-01` and `int-02` pushed to `origin`; `python3 scripts/task_id.py list` read them back from GitHub (INT-01 done, INT-02 in progress).
+- Not run: a full claim against GitHub; the first one will be INT-03.
 
 ## Still open
 
-- Push tags `int-01` and `int-02`; until then the first claim would take INT-01 again.
 - GitHub settings, not set: protect `main` (pull requests only, no required approvals), protect `int-*` tags from deletion and updates, allow merge commits only.
 - Add the other three members as collaborators on GitHub (Arshi117).
 - Confirm draft review as draft pull requests, or choose local drafts.
 
 ## Next step
 
-Push the branch and open its pull request; after sign-off, merge it and set up the GitHub protections.
+Set up the GitHub protections and add the members (Arshi117's approval), then clarify what to build with team-clarify-intent.

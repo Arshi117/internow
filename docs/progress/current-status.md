@@ -1,25 +1,28 @@
 # Current status
 
-Updated: 2026-12-16 (INT-01: project init)
+Updated: 2026-12-16 (INT-02: team workflow and team skills)
 
-This records only the present, not history: at the end of a task, rewrite the affected lines instead of appending. Finished tasks are in the [task index](../plans/task-index.md) and their progress records.
+This records only the present, not history: it changes in a task's done step, rewriting the affected lines instead of appending. Finished tasks are in the [task index](../plans/task-index.md) and their progress records.
 
 ## Where we are
 
-- Project home set up (INT-01, done): agent rules, docs folders, task IDs and the doc check. Remote: public GitHub repo https://github.com/Arshi117/internow (`origin`). No intent doc, no stack, no app code.
+- Team project home (INT-01, INT-02 done): agent rules for four members, task IDs claimed by `int-NN` tags, pull request flow, team skills in `.claude/skills/team-*`. Public GitHub repo https://github.com/Arshi117/internow. No intent doc, no stack, no app code.
 
 ## Waiting on
 
-- Nothing open.
+- Arshi117: approve GitHub settings: protect `main` (pull requests only), protect `int-*` tags, merge commits only.
+- Arshi117: add the other three members as collaborators.
+- Arshi117: confirm draft review as draft pull requests, or choose local drafts.
 
 ## Next steps
 
-1. Clarify what to build and write intent doc v1 in `docs/intent/` (clarify-intent).
-2. Decide what v1 promises and leaves out, in `docs/product/` (product-design).
-3. Choose the simplest stack that keeps those promises, in `docs/architecture/` (system-architecture); then scaffold it and add its checks to `scripts/check.py`.
+1. Clarify what to build and write intent doc v1 in `docs/intent/` (team-clarify-intent).
+2. Decide what v1 promises and leaves out, in `docs/product/` (team-product-design).
+3. Choose the simplest stack that keeps those promises, in `docs/architecture/` (team-system-architecture); then scaffold it and add its checks to `scripts/check.py`.
 
 ## Recent progress records
 
 At most 5, newest first; the full list is in the task index.
 
+- [INT-02 Team workflow and team skills](2026-12-16-int02-team-workflow.md)
 - [INT-01 Project init](2026-12-16-int01-project-init.md)
