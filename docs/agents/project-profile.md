@@ -1,6 +1,6 @@
 # Project profile
 
-verified: 2026-12-16 (INT-02, against the repo and GitHub)
+verified: 2026-12-16 (INT-03, against the repo and GitHub)
 
 Facts only, each with its source; what is not known yet goes under Unknowns. Rules live in AGENTS.md and the docs it routes to.
 
@@ -32,8 +32,9 @@ Shown with `python3`; substitute the Python command above.
 
 ## Delivery
 - remote: `origin` = https://github.com/Arshi117/internow, public, `main` tracks `origin/main` (source: created with gh, 2026-12-16, INT-01)
-- `main` branch protection and `int-*` tag protection: not set yet (source: GitHub, 2026-12-16)
-- merge method: merge commits; squash and rebase merges would drop `Mark done` commits (source: planning.md)
+- ruleset "main: pull requests only": `main` changes only by merging a pull request, no approvals required, no deletion or force push, no bypass for anyone (source: GitHub rulesets API, 2026-12-16, INT-03)
+- ruleset "int-NN task tags: no delete or move": `int-*` tags can be created but not deleted or moved (source: GitHub rulesets API, 2026-12-16, INT-03)
+- merge method: merge commits only; squash and rebase merges are turned off in the repo settings, since they would drop `Mark done` commits (source: GitHub repo settings, 2026-12-16, INT-03)
 - license, CI, release, deploy: none yet (source: repo tree 2026-12-16)
 
 ## Skill applicability
