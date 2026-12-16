@@ -6,11 +6,11 @@ This records only the present, not history: at the end of a task, rewrite the af
 
 ## Where we are
 
-- Project home set up (INT-01): agent rules, docs folders, task IDs and the doc check. Remote: public GitHub repo https://github.com/Arshi117/internow (`origin`). No intent doc, no stack, no app code.
+- Project home set up (INT-01, done): agent rules, docs folders, task IDs and the doc check. Remote: public GitHub repo https://github.com/Arshi117/internow (`origin`). No intent doc, no stack, no app code.
 
 ## Waiting on you
 
-- Whether INT-01 is done.
+- Nothing open.
 
 ## Next steps
 

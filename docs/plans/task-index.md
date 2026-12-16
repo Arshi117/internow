@@ -4,4 +4,4 @@ New task IDs are claimed with `python3 scripts/task_id.py claim --title … --sl
 
 | ID | Title | Branch | Claimed | Status |
 |---|---|---|---|---|
-| INT-01 | Project init (init-project) | `main` | 2026-12-16 | in progress |
+| INT-01 | Project init (init-project) | `main` | 2026-12-16 | done |

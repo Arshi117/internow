@@ -1,7 +1,8 @@
 # INT-01 · Project init
 
 - Date: 2026-12-16
-- Status: in progress
+- Status: done
+- Owner sign-off: "INT-01 完成" (2026-12-16)
 
 ## What was done
 
