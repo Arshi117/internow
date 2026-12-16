@@ -5,3 +5,4 @@ New task IDs are claimed with `python3 scripts/task_id.py claim --title … --sl
 | ID | Title | Branch | Claimed | Status |
 |---|---|---|---|---|
 | INT-01 | Project init (init-project) | `main` | 2026-12-16 | done |
+| INT-02 | Team workflow and team skills | `claude/int-02-team-workflow` | 2026-12-16 | in progress |
