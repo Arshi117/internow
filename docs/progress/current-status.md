@@ -1,12 +1,12 @@
 # Current status
 
-Updated: 2026-12-16 (INT-04: Codex support for team skills)
+Updated: 2026-12-16 (INT-05: project phases, research first)
 
 This records only the present, not history: it changes in a task's done step, rewriting the affected lines instead of appending. Finished tasks are in the [task index](../plans/task-index.md) and their progress records.
 
 ## Where we are
 
-- Team project home (INT-01 to INT-04 done): agent rules for four members, task IDs claimed by `int-NN` tags, pull request flow, team skills in `.claude/skills/team-*` (Claude Code) with a synced copy in `.agents/skills/` (Codex). Public GitHub repo https://github.com/Arshi117/internow; `main` and `int-*` tags protected, merge commits only. No intent doc, no stack, no app code.
+- Team project home (INT-01 to INT-05 done): agent rules for four members, task IDs claimed by `int-NN` tags, pull request flow, team skills in `.claude/skills/team-*` (Claude Code) with a synced copy in `.agents/skills/` (Codex). Public GitHub repo https://github.com/Arshi117/internow; `main` and `int-*` tags protected, merge commits only. No intent doc, no stack, no app code.
 
 ## Waiting on
 
@@ -17,14 +17,17 @@ This records only the present, not history: it changes in a task's done step, re
 
 ## Next steps
 
-1. Clarify what to build and write intent doc v1 in `docs/intent/` (team-clarify-intent).
-2. Decide what v1 promises and leaves out, in `docs/product/` (team-product-design).
-3. Choose the simplest stack that keeps those promises, in `docs/architecture/` (team-system-architecture); then scaffold it and add its checks to `scripts/check.py`.
+Phases and their order: [planning.md](../agents/planning.md), Project phases.
+
+1. Product research: market, competitors, target users, in `docs/research/`.
+2. Clarify what to build and write intent doc v1 in `docs/intent/` (team-clarify-intent).
+3. Decide what v1 promises and leaves out, in `docs/product/` (team-product-design).
 
 ## Recent progress records
 
 At most 5, newest first; the full list is in the task index.
 
+- [INT-05 Project phases, research first](2026-12-16-int05-project-phases.md)
 - [INT-04 Codex support for team skills](2026-12-16-int04-codex-skills.md)
 - [INT-03 Record GitHub protections](2026-12-16-int03-github-protections.md)
 - [INT-02 Team workflow and team skills](2026-12-16-int02-team-workflow.md)
