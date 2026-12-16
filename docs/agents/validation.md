@@ -8,7 +8,7 @@ Which checks exist, how to run them, what each one proves, and how evidence is c
 
 - It holds only checks that pass today: a check that is red from day one teaches everyone to ignore red.
 - A check that cannot pass yet goes under Not yet, with why and when it will be added.
-- It runs on this computer. CI only when the owner asks for it, and CI then runs this same command.
+- It runs on each member's computer (Windows, macOS or Linux; Python command in the [project profile](project-profile.md)). CI only when the team asks for it, and CI then runs this same command.
 - When the stack is chosen, its format, type and test commands join `scripts/check.py` and get an entry here.
 
 ## Checks
@@ -27,6 +27,13 @@ Each check is listed as: name, command, what it proves, when to run it.
   - the project profile stays a fact sheet: at most 60 lines, with a `verified:` line.
 - Static discovery evidence only: it does not prove that a host loads these files.
 - Run: after creating, moving, renaming or deleting a doc, after editing AGENTS.md or `docs/agents/`, and after updating `docs/progress/current-status.md`.
+
+### task-id
+
+- Command: `python3 scripts/test_task_id.py` (exit 0 = pass)
+- Proves: on a throwaway local remote in a temporary folder, `scripts/task_id.py` numbers claims in order, takes the next number when another member pushes the same one first, and `list` and `index` report each task with `Mark done` commits counted as done.
+- Does not prove: behaviour against GitHub itself, such as tag protection rules.
+- Run: after changing `scripts/task_id.py`.
 
 ## Not yet
 
