@@ -1,7 +1,7 @@
 # INT-04 · Codex support for team skills
 
 - Date: 2026-12-16
-- Status: in progress
+- Status: done
 
 ## What was done
 
@@ -13,6 +13,7 @@
 ## Decisions
 
 - Arshi117, 2026-12-16: a teammate uses Codex; go ahead with a copy, a sync script and a check ("开 INT-04").
+- Arshi117, 2026-12-16, sign-off: "INT-04 完成".
 - Agent's choice, explained to Arshi117 before the go-ahead: a copied folder, not a symlink. Codex follows symlinks, but git on Windows checks symlinks out as plain text files by default.
 
 ## Problems met
