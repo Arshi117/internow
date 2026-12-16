@@ -1,7 +1,7 @@
 # INT-03 · Record GitHub protections
 
 - Date: 2026-12-16
-- Status: in progress
+- Status: done
 
 ## What was done
 
@@ -16,6 +16,7 @@
 
 - Arshi117, 2026-12-16: apply the protections ("加上保护").
 - Arshi117, 2026-12-16: record them in a task of their own ("开 INT-03 记录").
+- Arshi117, 2026-12-16, sign-off: "INT-03 完成".
 
 ## Problems met
 
