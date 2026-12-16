@@ -1,31 +1,44 @@
 # Project profile
 
-verified: 2026-12-16 (INT-01, before the first commit)
+verified: 2026-12-16 (INT-02, against the repo and GitHub)
 
 Facts only, each with its source; what is not known yet goes under Unknowns. Rules live in AGENTS.md and the docs it routes to.
 
 ## Identity
-- Project name: internow; what it is goes in the first intent doc (source: owner, 2026-12-16)
-- Task-ID prefix: `INT`, fixed (source: owner's choice, 2026-12-16, INT-01)
+- Project name: internow; what it is goes in the first intent doc (source: Arshi117, 2026-12-16)
+- Task-ID prefix: `INT`, fixed (source: Arshi117's choice, 2026-12-16, INT-01)
+- Team: four members, roles not assigned yet; decision rules in [team.md](team.md) (source: Arshi117, 2026-12-16, INT-02)
 
 ## Stack
 - Not chosen; no app code yet. Accepted choices will be in `docs/architecture/` (source: INT-01)
-- Repo tools are Python 3 scripts run with `python3` (source: checked 2026-12-16)
+- Repo tools are Python 3.8+ scripts; they use only the standard library (source: scripts/, 2026-12-16)
+
+## Environment
+- Members' operating systems and agents are not known; commands here are written to work on Windows, macOS and Linux (source: Arshi117, 2026-12-16, INT-02)
+- Python command: `python3` on macOS and Linux; on Windows `python3` if it prints a 3.x version, else `python` or `py -3` (source: checked 2026-12-16)
+- git 2.31 or later: `task_id.py` uses `git rev-parse --path-format` (source: scripts/task_id.py)
+- GitHub CLI `gh` for pull requests; optional, the GitHub website does the same (source: planning.md)
 
 ## Commands
+Shown with `python3`; substitute the Python command above.
 - check (the one entry): `python3 scripts/check.py` (source: scripts/check.py)
 - claim a task ID: `python3 scripts/task_id.py claim --title … --slug … [--branch-prefix …]` (source: scripts/task_id.py)
+- list tasks: `python3 scripts/task_id.py list`; rewrite the task index: `python3 scripts/task_id.py index` (source: scripts/task_id.py)
 - build and test: none until app code exists (source: repo tree 2026-12-16)
 
 ## Conventions
-- language: owned by [document-governance.md](document-governance.md); commits and branches: owned by [planning.md](planning.md); base branch `main`
+- language: owned by [document-governance.md](document-governance.md); commits, branches and pull requests: owned by [planning.md](planning.md); base branch `main`
+- team skills: `.claude/skills/team-*/`, adapted from Arshi117's personal skills in INT-02 (source: repo tree)
 
 ## Delivery
-- remote: `origin` = https://github.com/Arshi117/internow, public, `main` tracks `origin/main` (source: owner's request, created with gh, 2026-12-16, INT-01)
+- remote: `origin` = https://github.com/Arshi117/internow, public, `main` tracks `origin/main` (source: created with gh, 2026-12-16, INT-01)
+- `main` branch protection and `int-*` tag protection: not set yet (source: GitHub, 2026-12-16)
+- merge method: merge commits; squash and rebase merges would drop `Mark done` commits (source: planning.md)
 - license, CI, release, deploy: none yet (source: repo tree 2026-12-16)
 
 ## Skill applicability
-- Main path, where these user-level skills are installed: clarify-intent → product-design → system-architecture (prototype for what only an experiment can settle). Small changes skip them.
+- Main path, using the team skills: team-clarify-intent → team-product-design → team-system-architecture (team-prototype for what only an experiment can settle). Small changes skip them.
 
 ## Unknowns
 - What exactly to build: no intent doc yet (source: INT-01)
+- Members' roles, operating systems and agents (source: INT-02)
