@@ -15,7 +15,7 @@ This file holds only red lines and routes. Every detailed rule has one owner bel
 - The stack and services are the accepted records in `docs/architecture/`. Do not add or change a language, framework, platform or external service yourself; propose it.
 - An R item is confirmed only when its decider says "confirm R-xx to R-yy" / "确认 R-xx 到 R-yy" or names the IDs; build nothing on a draft item.
 - Member-facing docs (intent, product, plans, research) are reviewed as draft pull requests ([draft review](docs/agents/document-governance.md)).
-- Use the team skills in `.claude/skills/` (`team-*`), not personal skills with the same base name.
+- Use the team skills (`team-*`), not personal skills with the same base name. Edit them only in `.claude/skills/`, then run `python3 scripts/sync_skills.py` for the Codex copy ([team.md](docs/agents/team.md), Tools).
 - Chat history from other sessions is not a handoff source.
 
 ## Routes
@@ -27,7 +27,7 @@ This file holds only red lines and routes. Every detailed rule has one owner bel
 | Running, adding or repairing checks; claiming something works | [validation.md](docs/agents/validation.md) | "checked" means something different each time; claims rest on no evidence |
 | Creating, moving or superseding a document; two documents disagree | [document-governance.md](docs/agents/document-governance.md) | decisions end up in chat or the wrong folder; two docs give two answers |
 | Continuing work or finding history | [current status](docs/progress/current-status.md), then `python3 scripts/task_id.py list` | work restarts from guesses or old chat |
-| New idea, intent, product, architecture, experiment, prompt, git undo or rule file work | the matching `.claude/skills/team-*/SKILL.md` (other agents read it as a doc) | the team's process is skipped |
+| New idea, intent, product, architecture, experiment, prompt, git undo or rule file work | the matching team skill: `.claude/skills/team-*/` (Claude Code), `.agents/skills/team-*/` (Codex); other agents read its `SKILL.md` as a doc | the team's process is skipped |
 | Product, design or code work | `docs/intent/`, then `docs/product/` (none yet) | an unconfirmed guess or a broken promise gets built |
 | Choosing a language, framework, platform or service | `docs/architecture/` (none yet) | an accepted decision is silently reversed |
 
