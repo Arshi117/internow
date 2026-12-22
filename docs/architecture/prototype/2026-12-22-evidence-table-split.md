@@ -35,7 +35,7 @@ Serves feature F3 (job evidence table), and the length and allowance fields of F
 
 Run once on 2026-12-22. **Verdict: refutes.** Plain rules alone do not reach 90% on every column. They come close enough to do the first sort, with the student correcting it.
 
-18 postings from the roles S1 counted (8 companies): 6 to write the rules from, 12 that count (394 scored lines).
+18 postings from the roles S1 counted plus its two borderline ones (9 companies): 6 to write the rules from, 12 that count (394 scored lines).
 
 | Measure, on the 12 postings that count | Found | Shown right | 90% reached |
 |---|---|---|---|
