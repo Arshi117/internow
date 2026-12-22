@@ -1,6 +1,6 @@
 State: draft
 
-# Malaysia CS internship market: needs first (desk research v3)
+# Malaysia CS internship market: needs first (desk research v4)
 
 Task: INT-06. First written 2026-12-17, reworked 2026-12-22. Method: desk research from public web sources only; no student or employer has been interviewed yet. Every finding cites its source; a claim with no source is marked **Hypothesis**.
 
@@ -15,7 +15,7 @@ The order set by the requester (2026-12-22): find the needs, then decide the web
 1. **Demand is large and forced.** 250,000 to 280,000 students a year must complete an internship or work-based learning; since 1 June 2026 employers of expatriates must offer places too.
 2. **Best-supported needs:** knowing the allowance before applying, matching the placement length to what employers want, and proving practical skill rather than grades.
 3. **Weakly supported:** needing interview questions, company reviews or an application tracker. These are part of the original idea, but we found no Malaysian evidence that students rank them high.
-4. **Proposed way to stand out:** be the site that knows the student's university. It shows CS internships that satisfy that university's rules, what they pay, and what the student still lacks for them. No service found does the first part.
+4. **Focus (Arshi117, 2026-12-22):** record a student's applications from every channel, then help with a job evidence table and university fit. Students keep finding jobs on LinkedIn and similar sites; we do not list jobs. The record is the way in; the evidence table and university fit are what should set us apart.
 5. **Known limit:** no source found asks Malaysian CS students what is hardest, and we have not asked them, so the feature order is a judgement, not a proven demand.
 
 ## Side A: what employers want
@@ -83,62 +83,78 @@ The student studies found cover mechatronics or other fields, not CS.
 | MyFutureJobs (SOCSO) | national portal including industrial training ([MyGov](https://www.malaysia.gov.my/en/digital-services/myfuturejobs-industrial-job-and-training-application)) | general jobs |
 | University portals | company lists and postings, some with allowances ([UM FCSIT](https://careerportal.fsktm.um.edu.my/job/1387)) | one university each |
 | Glassdoor, LeetCode, Taro | interview experiences and reviews ([Glassdoor, Grab](https://www.glassdoor.sg/Interview/Grab-Interview-Questions-E958580.htm)) | few Malaysian intern entries |
+| **LinkedIn job tracker** (new in v4) | lists applications made on LinkedIn, with the resume used ([LinkedIn](https://www.linkedin.com/help/linkedin/answer/a512329)) | knows only applications made on LinkedIn |
+| **Simplify** (new in v4) | free tracker that saves applications by itself and shows which resumes perform ([Simplify](https://simplify.jobs/job-application-tracker)) | closest to N6; no university rules seen |
+| **Teal, Huntr** (new in v4) | trackers that compare a resume with one posting's keywords ([Teal](https://www.tealhq.com/tool/resume-job-description-match), [Huntr](https://help.huntr.co/en/articles/11030569-keyword-extraction-matching); search results only) | keywords, not proof of work; no university rules seen |
 | **SheCodes job board** (new in v3) | global board that lists Malaysian software internships, with skill match, AI interview practice and an applied mark ([example](https://www.shecodes.io/jobs/software-engineer-intern-avanade-060110)) | not built for Malaysia; no university rules or allowance data seen |
 
 Glints describes internships and graduate jobs in Malaysia on its own page ([Glints](https://employers.glints.my/recruitment)), and Ricebowl lists internships ([Ricebowl](https://www.ricebowl.my/about)); both come from search results only and were not checked for CS listings. NodeFlair and GradMalaysia are still unchecked.
 
 **Change from v1:** v1 guessed that combining listings, interview questions, reviews and a tracker was the gap. That was the original feature list, not a proven need, so it is withdrawn as a conclusion.
 
-## Feature list (proposed, not decided)
+## Features
 
-**One-line pitch:** choose your university, and see the CS internships that count for your degree, what they pay, and what you still need to get them.
+The two focuses below were chosen by Arshi117 on 2026-12-22. The details inside them are proposals; requirements are confirmed in phase 2.
 
-"Difference" compares with the services above. "Can we build it" is a judgement until a spike says otherwise.
+**One-line pitch:** apply wherever you like; we keep the record, show what you still need to prove for the jobs you want most, and check that they count for your degree.
 
-### What makes us stand out
+IDs are kept from v3, so older notes still point to the right feature.
 
-| # | Feature | What the student gets | Need | Difference | Can we build it |
-|---|---|---|---|---|---|
-| F1 | **University fit** | pick university and programme; every internship shows fits, too short or not stated; a countdown says when to start applying | N2 | **strong**: none found | spike S3 |
-| F2 | **Allowance made clear** | amount on every card, or a plain "not stated"; CS medians by role and city; a mark when it is under the RM600 MySIP level for degree students | N1 | **medium**: SuperJobs has medians for all fields | spikes S1, S2 |
-| F3 | **Skill gap** | compare my skills with this posting, and with what most CS postings ask; a list of what to learn next | N3 | **medium**: SheCodes matches skills, but not for the Malaysian market as a whole | spike S2 |
-| F4 | **Posting check** | warns when a posting hides its length, allowance or real tasks, and gives questions to ask the company | N4 | **strong if true**: none seen, but not searched for specifically | spike S2 |
-
-### What the site needs to be useful
+### Focus 1: record applications from every channel
 
 | # | Feature | What the student gets | Need | Difference | Can we build it |
 |---|---|---|---|---|---|
-| F5 | **CS internship list** | only software, data, AI, network and security internships; filter by role, city and length; links to the original posting | N5 | weak alone, but F1 to F4 depend on it | spike S1 |
-| F6 | **Application tracker** | saved, applied, interview, offer; reminders; when to follow up | N6 | weak | yes, ordinary web work |
+| F6 | **Application record** | one list of every application: company, role, date, platform, status, resume version | N6 | weak alone: Simplify, Teal and Huntr track applications | spike S5 |
+| F4 | **Posting check**, now part of F6 | when a full posting is saved: length, allowance and tasks it does not state, with questions to ask the company | N4 | small addition | spike S2 |
+| F2 | **Allowance**, now one field of F6 | the amount the posting states, or "not stated", to compare offers | N1 | none: the posting already shows it | spike S2 |
 
-### Attractive, for later
+How an application gets in, least effort first:
+
+| Way in | Covers | Student does |
+|---|---|---|
+| Forwarded confirmation emails | platforms and company sites that send one | sets one forwarding rule |
+| LinkedIn's own data export | older applications made on LinkedIn: date, company, title, link ([LinkedIn](https://www.linkedin.com/help/linkedin/answer/50191)) | downloads and uploads one file |
+| Save button or phone share | company sites that send no email | one tap |
+| By hand | everything else | types company and role |
+
+Ruled out:
+
+- **Reading LinkedIn or BOSS Zhipin pages with an extension.** LinkedIn bans unauthorised extensions that copy data and may restrict the member's account ([LinkedIn](https://www.linkedin.com/help/linkedin/answer/a1341387)); BOSS Zhipin forbids unlicensed plug-ins that take data ([terms](https://about.zhipin.com/agreement?id=registerprotocol)). The save button therefore stays off on such sites.
+- **Reading a student's Gmail directly**, for now: an app whose server can reach that data needs a security assessment every year ([Google](https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification)).
+
+**Hypothesis:** company sites usually send a confirmation email, while chat-based platforms such as BOSS Zhipin do not. The resume version is probably missing from emails, so the student confirms it.
+
+### Focus 2: job evidence table and university fit
 
 | # | Feature | What the student gets | Need | Difference | Can we build it |
 |---|---|---|---|---|---|
-| F7 | Practice interview | questions made from the chosen posting, with feedback on answers | N7 | weak: many AI tools exist | spike S4; may need a paid AI service |
-| F8 | Question bank | original practice questions by topic, plus questions students submit | N7 | medium if Malaysian | yes for our own questions; submissions need users |
-| F9 | Resume check | what is missing for a CS internship | N3 | weak: Hiredly and SuperJobs offer resume tools | yes; may need a paid AI service |
-| F10 | Intern reviews | real tasks, supervision, allowance, would you go again | N4 | strong if filled | the code is easy, getting reviews is hard |
-| F11 | Project showcase | a page of projects to send to employers | N3 | weak: GitHub and Kabel | yes |
-| F12 | Employer posting | companies post directly, including 1:3 quota places | N8 | weak: MyNext is the official channel | the code is easy, getting companies is hard |
+| F3 | **Job evidence table** | choose 3 real jobs; each is split into must-have skills, results to deliver, and my proof; nice-to-haves stay apart; repeated requirements stand out; one biggest gap becomes a plan for the next one to two months | N3 | **medium**: Teal and Huntr match keywords for one posting; no tool seen in two searches compares several postings by proof of work. A US career centre teaches a similar exercise by hand ([VCU](https://careers.vcu.edu/applying-and-interviewing/preparing-to-apply/gap-analysis/)) | spike S2 |
+| F1 | **University fit** | choose university and programme; each saved job shows fits, too short or not stated; a countdown says when to start applying | N2 | **strong**: none found | spike S3 |
 
-**Proposed first version:** F5 as the base, F1 and F2 as the reason to come, F4 as a small addition from the same data. F3 next. F6 if time allows.
+Only these 3 jobs need the full posting text, pasted by the student. Mass applications need only the basic record.
+
+### Dropped
+
+- **F5 CS internship list** and **F12 employer posting**: students already apply on large platforms (Arshi117, 2026-12-22), S1 found too few postings from permitted sources, and N5 has weak evidence. The cost: no listings to bring visitors from search.
+
+### Later, not in the focus
+
+F7 practice interview, F8 question bank, F9 resume check, F10 intern reviews, F11 project showcase. F11 could later hold the proof used in F3.
 
 ## Feasibility spikes
 
-Each spike answers one question with throwaway code and follows the team-prototype skill, in a task of its own. In this order, because the later ones need the postings from S1.
+Each spike answers one question with throwaway code and follows the team-prototype skill, in a task of its own.
 
-| # | Question | Serves | Passes when | If it fails |
-|---|---|---|---|---|
-| S1 | Can we get enough current Malaysian CS internships from sources whose rules allow it? | F5 and all others | at least 50 open postings from at least 2 permitted sources | hand-curated list or employers post (F12) |
-| S2 | Can length, allowance and skills be read correctly from posting text? | F2, F3, F4 | at least 9 of 10 correct on 50 postings checked by hand, "not stated" included | manual entry, or drop F3 |
-| S3 | Do the CS rules of 5 universities fit one simple structure, and can a posting be judged against them? | F1 | all 5 fit, each with an official source, and 20 postings are judged correctly | show each university's page without judging |
-| S4 | Are generated interview questions good enough to practise with? | F7 | proposed only if F7 is chosen | use F8 |
+| # | Question | Serves | Passes when | If it fails | State |
+|---|---|---|---|---|---|
+| S1 | Can we get enough current Malaysian CS internships from sources whose rules allow it? | F5 | at least 50 open postings from at least 2 permitted sources | hand-curated list or employers post | **failed**: 16 of 50 ([INT-08](https://github.com/Arshi117/internow/pull/7)); F5 dropped |
+| S2 | Can posting text be split correctly into must-have skills, results to deliver and nice-to-haves, with length and allowance read or marked "not stated"? | F3, F4, F2 | at least 9 of 10 correct on about 20 postings with answers written beforehand, and no invented requirement | the student fills the table with guidance | next |
+| S3 | Do the CS rules of 5 universities fit one simple structure, and can a posting be judged against them? | F1 | all 5 fit, each with an official source, and 20 postings are judged correctly | show each university's page without judging | open |
+| S4 | Are generated interview questions good enough to practise with? | F7 | proposed only if F7 is chosen | use F8 | not needed now |
+| S5 | Can confirmation emails and LinkedIn's export be turned into correct records, without catching unrelated mail? | F6 | at least 9 of 10 correct on 20 real records, about half from company sites | save button and entry by hand | waiting for real samples |
 
-- Early signal, S1: JobStreet and NodeFlair refused simple automated requests (HTTP 403) on 2026-12-22; SuperJobs and the UM FCSIT portal answered, and their robots.txt files allow general crawling (SuperJobs blocks its API and some search addresses). Robots.txt is not the same as permission to republish, so S1 reads each site's terms first.
-- **S1 result (INT-08, 2026-12-22): fails.** Permitted sources gave 16 counted postings against 50, so F5 starts hand-curated or with employers posting; details in [pull request 7](https://github.com/Arshi117/internow/pull/7). S2 is worth less if entry is by hand; S3 is not affected.
+- S5 waits because nobody on the team has confirmation emails yet (Arshi117, 2026-12-22). Invented emails would only test our own guesses. Real ones stay off the public repo.
 - Early signal, S3: UTM, UPM and APU publish their CS lengths openly (20, 24 and 16 weeks).
-- S1 to S3 need no paid service or sign-up as planned.
 
 ## Later: check demand with students
 
@@ -149,13 +165,13 @@ Not possible now. Until it is, treat the feature order as a guess. Cheapest firs
 - **Copying from other sites.** Glassdoor's terms restrict copying its content ([terms](https://glassdoor.com/about/terms.htm)); terms of job boards and LeetCode were not checked. Safer: student submissions, original text, links. Not legal advice.
 - **Personal data.** Resumes and application records fall under the PDPA, whose 2024 amendment adds breach notification and processor duties ([Baker McKenzie](https://insightplus.bakermckenzie.com/bm/data-technology/malaysia-personal-data-protection-amendment-act-2024-to-come-into-force)). Storing less lowers the risk.
 - **Cold start.** N4 and N7 need many contributors before they are useful.
-- **Funded competitors.** Competing on listings alone (N5) is hard.
+- **Funded competitors.** Recording applications alone is already free elsewhere (Simplify), so focus 2 has to carry the difference.
+- **Forwarded emails.** They hold personal data and a loose rule could catch unrelated mail; keep only the fields of the record and delete the email.
 
 ## Open questions
 
-1. Is university fit (F1) the main reason to come, or should another feature lead?
-2. Which 5 universities go first in S3?
-3. Is the first version F5, F1, F2 and F4, or fewer?
+1. Which 5 universities go first in S3?
+2. Which focus comes first if time is short: a simple record by hand with the evidence table, or automatic recording?
 
 ## Sample
 

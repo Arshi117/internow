@@ -16,6 +16,7 @@ topics: [research, internship, needs]
 - 2026-12-22, v2 of the same draft: reordered to needs, then candidate features, then feasibility spikes. Added employer demand (1:3 policy, 11 sampled postings), student-side evidence, eight needs ranked by evidence, two competitors missed in v1 (Kabel, SuperJobs), interview questions with a pass threshold, and three spike questions. The v1 gap hypothesis is withdrawn as a conclusion.
 - Merged `origin/main` and added this record's frontmatter (INT-07).
 - 2026-12-22, v3 of the same draft: interviews postponed; twelve candidate features (F1 to F12) with what sets each apart, a proposed first version, and four spikes with pass conditions (S1 to S4). Checked the CS training length at UTM, UPM and APU from their own documents; added the SheCodes job board as a competitor.
+- 2026-12-22, v4 of the same draft: features regrouped around the two focuses Arshi117 chose; job list and employer posting dropped after S1; allowance and posting check folded into the application record; ways to record applications compared, with LinkedIn's, BOSS Zhipin's and Google's own rules; LinkedIn's tracker, Simplify, Teal and Huntr added as competitors; spike S5 added.
 
 ## Decisions
 
@@ -24,6 +25,8 @@ topics: [research, internship, needs]
 - Arshi117, 2026-12-17, next step: start with market research ("先做市场调研 (推荐)").
 - Arshi117, 2026-12-22, order of the research: "我们先要去了解马来西亚市场上对于 intern 有什么需求，找到需求后再去决定我们这个网站到底做什么功能。至于这些功能我们是否可以实现，可以做一个简单的 spike。" No feature is chosen yet; the 2026-12-17 feature list is an idea to test.
 - Arshi117, 2026-12-22, no interviews for now, features first and then spikes: "咱先别说访谈这些，目前我们没有这个条件。[…] 把能做的功能都列出来，然后我们再去做 Spike，看一下这个功能是否可以实现". The feature list is a proposal; no feature is confirmed.
+- Arshi117, 2026-12-22, no job list: "我觉得我们岗位方面好像就没有什么必要做了。因为大家去投实习岗位的话，都是去一些大平台投，比如说领英之类的".
+- Arshi117, 2026-12-22, focus: "我觉得我们目前的功能可以主要 focus on：1. 从各方面渠道记录投递记录 2. 帮学生做岗位证据表和大学匹配".
 
 ## Problems met
 
@@ -39,15 +42,16 @@ topics: [research, internship, needs]
 - `python3 scripts/check.py`: document-authority (93 references), task-id and skills-sync pass (2026-12-17).
 - `python3 scripts/check.py`: all checks pass on v2 (2026-12-22).
 - `python3 scripts/check.py`: all checks pass on v3 (2026-12-22).
-- Not run: interviews (postponed) and the feasibility spikes S1 to S4 (proposed in the doc).
+- `python3 scripts/check.py`: all checks pass on v4 (2026-12-22).
+- Not run: interviews (postponed) and spikes S2, S3 and S5; S1 ran as INT-08.
 
 ## Still open
 
 - Team reads the research draft; Arshi117 approves it.
-- Which features to keep and which one leads; then spikes S1 to S3.
+- Spikes S2 and S3; S5 once someone has real confirmation emails.
 - Demand is not checked with students; postponed until the team can.
 - Two unchecked platforms: NodeFlair, GradMalaysia.
 
 ## Next step
 
-Arshi117 picks the features to test, then spikes S1 to S3 run in a task of their own; phase 2 (team-clarify-intent) uses their results.
+Spike S2 (job evidence table) in a task of its own, then S3; phase 2 (team-clarify-intent) uses their results.
