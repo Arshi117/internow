@@ -28,6 +28,7 @@ The project moves through these phases in order. Each phase is one or more tasks
 
 - Command: `python3 scripts/task_id.py claim --title "<short title>" --slug <short-name> [--branch-prefix <prefix>]`. It works from the main checkout or any worktree, and needs `origin`.
 - What it does: reads the `int-NN` tags on `origin`, tags `origin/main` as the next number and pushes that one tag. If someone else pushed the same number first, `origin` rejects the push and the script takes the next number. Then it creates the branch `<branch-prefix>/int-NN-<slug>` from `origin/main` in a new worktree at `.claude/worktrees/int-NN-<slug>` (ignored by git). It never commits to `main`.
+- Right after claiming, in the new worktree, run `python3 scripts/task_id.py index` and commit it as `INT-NN: Update task index`, so the task's own documents can name their task ([Frontmatter](document-governance.md#frontmatter)).
 - Pushing the claim tag is part of claiming; it needs no further approval. Never move or delete an `int-NN` tag.
 - `--branch-prefix` defaults to `claude`; members may use their own name. Slugs are lowercase words joined by hyphens.
 - `python3 scripts/task_id.py list` shows every task: ID, status, date, who claimed it, branch, title.
@@ -71,7 +72,7 @@ A task is done only when its author says so ([team.md](team.md)); saying so also
 
 ## Progress records
 
-Every task has a progress record `docs/progress/YYYY-MM-DD-intNN-<short-name>.md` (completion date, kebab-case name), written in the task branch, so the team reads it in the pull request. Sections, in this order:
+Every task has a progress record `docs/progress/YYYY-MM-DD-intNN-<short-name>.md` (completion date, kebab-case name), written in the task branch, so the team reads it in the pull request. It starts with the frontmatter and first heading in [document-governance.md](document-governance.md#frontmatter); its `status` follows the task. Sections, in this order:
 
 - What was done — what was done, with links.
 - Decisions — every confirmation, approval and sign-off: who, exact words, date, or a link to it on GitHub ([team.md](team.md)). "None" when there were none.
