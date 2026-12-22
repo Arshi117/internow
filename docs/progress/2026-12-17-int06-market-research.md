@@ -15,6 +15,7 @@ topics: [research, internship, needs]
 - Draft research doc: [2026-12-17-malaysia-cs-internship-market.md](../research/2026-12-17-malaysia-cs-internship-market.md) (`State: draft`), with a gap hypothesis, a validation plan and open questions for phase 2.
 - 2026-12-22, v2 of the same draft: reordered to needs, then candidate features, then feasibility spikes. Added employer demand (1:3 policy, 11 sampled postings), student-side evidence, eight needs ranked by evidence, two competitors missed in v1 (Kabel, SuperJobs), interview questions with a pass threshold, and three spike questions. The v1 gap hypothesis is withdrawn as a conclusion.
 - Merged `origin/main` and added this record's frontmatter (INT-07).
+- 2026-12-22, v3 of the same draft: interviews postponed; twelve candidate features (F1 to F12) with what sets each apart, a proposed first version, and four spikes with pass conditions (S1 to S4). Checked the CS training length at UTM, UPM and APU from their own documents; added the SheCodes job board as a competitor.
 
 ## Decisions
 
@@ -22,12 +23,13 @@ topics: [research, internship, needs]
 - Arshi117, 2026-12-17, scope and target user: "我感觉都可以，还有就是汇集一些网上的intern 题目，目标用户就是马来西亚本地 申请计算机相关职位实习的学生,找实习机会,简历与面试准备,公司评价与经验,申请进度追踪". This is input for research, not a confirmed requirement.
 - Arshi117, 2026-12-17, next step: start with market research ("先做市场调研 (推荐)").
 - Arshi117, 2026-12-22, order of the research: "我们先要去了解马来西亚市场上对于 intern 有什么需求，找到需求后再去决定我们这个网站到底做什么功能。至于这些功能我们是否可以实现，可以做一个简单的 spike。" No feature is chosen yet; the 2026-12-17 feature list is an idea to test.
+- Arshi117, 2026-12-22, no interviews for now, features first and then spikes: "咱先别说访谈这些，目前我们没有这个条件。[…] 把能做的功能都列出来，然后我们再去做 Spike，看一下这个功能是否可以实现". The feature list is a proposal; no feature is confirmed.
 
 ## Problems met
 
 - Problem: several searches returned nothing usable for Glints, NodeFlair, Ricebowl, GradMalaysia and MauKerja, and no current Malaysian survey on internship-search difficulty.
   - Status: open.
-  - How it was solved: search results now cover Glints and Ricebowl (same company as MauKerja) through their own pages, but those pages were not opened or checked for CS listings; NodeFlair and GradMalaysia stay unchecked. No Malaysian CS student survey was found in the second round either, so the interviews carry that question.
+  - How it was solved: search results now cover Glints and Ricebowl (same company as MauKerja) through their own pages, but those pages were not opened or checked for CS listings; NodeFlair and GradMalaysia stay unchecked. No Malaysian CS student survey was found in the second round either, so the question stays open.
 - Problem: JobStreet and NodeFlair refused automated page requests (HTTP 403), so the posting sample comes from other sites.
   - Status: open.
   - How it was solved: not worked around; the sample's limits are stated in the doc.
@@ -36,14 +38,16 @@ topics: [research, internship, needs]
 
 - `python3 scripts/check.py`: document-authority (93 references), task-id and skills-sync pass (2026-12-17).
 - `python3 scripts/check.py`: all checks pass on v2 (2026-12-22).
-- Not run: student and employer interviews, and the feasibility spikes (both proposed in the doc).
+- `python3 scripts/check.py`: all checks pass on v3 (2026-12-22).
+- Not run: interviews (postponed) and the feasibility spikes S1 to S4 (proposed in the doc).
 
 ## Still open
 
 - Team reads the research draft; Arshi117 approves it.
-- Interviews with students, employers and coordinators; who runs them is not decided.
+- Which features to keep and which one leads; then spikes S1 to S3.
+- Demand is not checked with students; postponed until the team can.
 - Two unchecked platforms: NodeFlair, GradMalaysia.
 
 ## Next step
 
-Run the interviews, rank the needs, then choose features in phase 2 (team-clarify-intent); spikes follow for the chosen features only.
+Arshi117 picks the features to test, then spikes S1 to S3 run in a task of their own; phase 2 (team-clarify-intent) uses their results.

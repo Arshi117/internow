@@ -1,6 +1,6 @@
 State: draft
 
-# Malaysia CS internship market: needs first (desk research v2)
+# Malaysia CS internship market: needs first (desk research v3)
 
 Task: INT-06. First written 2026-12-17, reworked 2026-12-22. Method: desk research from public web sources only; no student or employer has been interviewed yet. Every finding cites its source; a claim with no source is marked **Hypothesis**.
 
@@ -8,14 +8,15 @@ Task: INT-06. First written 2026-12-17, reworked 2026-12-22. Method: desk resear
 
 What does the Malaysian market need around internships for **local students applying for computer-science-related roles**? "Need" has two sides: what employers want from interns, and what students need to find and get through a placement.
 
-The order set by the requester (2026-12-22): find the needs, then decide the website's features, then check with a small spike whether they can be built. So this document lists needs and candidate features; it chooses no feature.
+The order set by the requester (2026-12-22): find the needs, then decide the website's features, then check with a small spike whether they can be built. Interviews are not possible now (requester, 2026-12-22), so features are listed from desk evidence and tested for feasibility by spikes. This document proposes; it decides no feature.
 
 ## Answer in short
 
 1. **Demand is large and forced.** 250,000 to 280,000 students a year must complete an internship or work-based learning; since 1 June 2026 employers of expatriates must offer places too.
 2. **Best-supported needs:** knowing the allowance before applying, matching the placement length to what employers want, and proving practical skill rather than grades.
 3. **Weakly supported:** needing interview questions, company reviews or an application tracker. These are part of the original idea, but we found no Malaysian evidence that students rank them high.
-4. **Biggest hole:** no source found asks Malaysian CS students what is hardest. Interviews (below) should come before choosing features.
+4. **Proposed way to stand out:** be the site that knows the student's university. It shows CS internships that satisfy that university's rules, what they pay, and what the student still lacks for them. No service found does the first part.
+5. **Known limit:** no source found asks Malaysian CS students what is hardest, and we have not asked them, so the feature order is a judgement, not a proven demand.
 
 ## Side A: what employers want
 
@@ -47,7 +48,7 @@ A hand-picked sample of 11 Malaysian software intern postings from 2025 and 2026
 
 ## Side B: what students need
 
-- **A placement in time, or graduation slips.** UTM's Bachelor of Computer Science requires at least 20 weeks ([UTM](https://comp.utm.my/industrialtraining/?p=43)); Universiti Malaya makes training compulsory, with length set by programme ([UM](https://citra.um.edu.my/faq-students)). Students without a placement risked a delay during Covid ([The Sun, 2021](https://www.pressreader.com/malaysia/the-sun-malaysia/20210721/281487869368691)).
+- **A placement in time, or graduation slips.** UTM's Bachelor of Computer Science requires at least 20 weeks ([UTM](https://comp.utm.my/industrialtraining/?p=43)); UPM's computer science faculty requires 24 weeks ([UPM guideline](https://fsktm.upm.edu.my/upload/dokumen/202509171021363._INDUSTRIAL_TRAINING_GUIDELINE_4TH_EDITION.pdf)) and APU at least 16 ([APU](https://www.apu.edu.my/course/bsc-hons-in-computer-science)); Universiti Malaya makes training compulsory, with length set by programme ([UM](https://citra.um.edu.my/faq-students)). Students without a placement risked a delay during Covid ([The Sun, 2021](https://www.pressreader.com/malaysia/the-sun-malaysia/20210721/281487869368691)).
 - **A placement that fits the field and the length.** In a 2026 study of 56 IIUM mechatronics students, many struggled to find a placement in their field and accepted mismatched companies. They asked to extend training from 10–12 weeks to three to six months, because many companies prefer longer placements, and for more university–company partnerships ([JERE 2026](https://ejournal.unimap.edu.my/index.php/jere/article/download/3017/1630/13313)).
 - **Real work and guidance.** The same study reports limited technical exposure, unclear job scope and lack of structured guidance as recurring themes, although overall satisfaction was high.
 - **Knowing the allowance.** On SuperJobs only 528 of 2,122 open internships (25%) showed an allowance in October 2026. The median was RM950 overall and RM925 for IT (30 listings; middle half RM762 to RM1,144) ([SuperJobs](https://superjobs.my/resources/internship-allowance-malaysia)). No general legal minimum exists.
@@ -62,7 +63,7 @@ The student studies found cover mechatronics or other fields, not CS.
 | # | Need | Who has it | Evidence today | Already served by |
 |---|---|---|---|---|
 | N1 | See allowance before applying | students | **Medium**: 25% of SuperJobs listings show it, 3 of our 11 postings | SuperJobs publishes medians |
-| N2 | Match university length and dates to what the employer wants | both | **Medium**: university rules, posting lengths, IIUM study | none found |
+| N2 | Match university length and dates to what the employer wants | both | **Medium**: CS rules of 16, 20 and 24 weeks at three universities, posting lengths, IIUM study | none found in two searches |
 | N3 | Prove practical skill without work experience | both | **Medium**: employer survey, posting requirements | Kabel (company projects) |
 | N4 | Know whether the work is real and in the field | students | **Medium-low**: IIUM study, not CS | Glassdoor, thinly |
 | N5 | Find CS internships without checking many sites | students | **Low**: many sites exist; no evidence that this hurts | JobStreet, Hiredly, MyNext, SuperJobs and others |
@@ -77,60 +78,70 @@ The student studies found cover mechatronics or other fields, not CS.
 | JobStreet, Indeed, LinkedIn | many listings, some allowances | all fields; no university requirements |
 | Hiredly | Malaysian job portal, CV building, AI matching ([Hiredly](https://my.hiredly.com/llms.txt)) | all fields |
 | **Kabel** (new in v2) | hires early talent through real company projects; names tech companies as customers ([Kabel](https://kabel.my/)) | closest to N3; no allowance data or university rules seen |
-| **SuperJobs** (new in v2) | 2,122 open internships and published allowance medians in October 2026 ([SuperJobs](https://superjobs.my/resources/internship-allowance-malaysia)) | closest to N1; all fields |
+| **SuperJobs** (new in v2) | 2,122 open internships and published allowance medians in October 2026 ([SuperJobs](https://superjobs.my/resources/internship-allowance-malaysia)) | closest to N1; also offers a CV check and a pay check ([home page](https://superjobs.my/)); all fields |
 | MyNext (TalentCorp) | the channel for 1:3 policy places ([mynext](https://www.mynext.my/about)) | reported as partly malfunctioning in July 2026 ([JETRO](https://www.jetro.go.jp/ext_images/jetro/overseas/my_kualalumpur/platform/202607-2.pdf)) |
 | MyFutureJobs (SOCSO) | national portal including industrial training ([MyGov](https://www.malaysia.gov.my/en/digital-services/myfuturejobs-industrial-job-and-training-application)) | general jobs |
 | University portals | company lists and postings, some with allowances ([UM FCSIT](https://careerportal.fsktm.um.edu.my/job/1387)) | one university each |
 | Glassdoor, LeetCode, Taro | interview experiences and reviews ([Glassdoor, Grab](https://www.glassdoor.sg/Interview/Grab-Interview-Questions-E958580.htm)) | few Malaysian intern entries |
+| **SheCodes job board** (new in v3) | global board that lists Malaysian software internships, with skill match, AI interview practice and an applied mark ([example](https://www.shecodes.io/jobs/software-engineer-intern-avanade-060110)) | not built for Malaysia; no university rules or allowance data seen |
 
 Glints describes internships and graduate jobs in Malaysia on its own page ([Glints](https://employers.glints.my/recruitment)), and Ricebowl lists internships ([Ricebowl](https://www.ricebowl.my/about)); both come from search results only and were not checked for CS listings. NodeFlair and GradMalaysia are still unchecked.
 
 **Change from v1:** v1 guessed that combining listings, interview questions, reviews and a tracker was the gap. That was the original feature list, not a proven need, so it is withdrawn as a conclusion.
 
-## Validation: talk to students before choosing features
+## Feature list (proposed, not decided)
 
-1. **Students:** 8 to 12 Malaysian CS students who looked for an internship in the past year, from public universities, private universities and polytechnics. Ask about what happened, not whether they like our idea:
-   - Tell me about your last search, from the first step to the offer. Which sites did you use?
-   - What took the most time? Where did you nearly give up?
-   - What did you not know before applying that you wish you had known?
-   - How did your university's dates and rules affect which companies you could take?
-   - How did you prepare for interviews, and what did you keep track of, and where?
-   - At the end: rank N1 to N7 by how much each one cost you.
-2. **Employers:** 3 to 5 people who hire software interns: how they find them, why they reject them, whether quota or length is a problem (N2, N3, N8).
-3. **University coordinators:** 2 or 3: what students most often get wrong.
+**One-line pitch:** choose your university, and see the CS internships that count for your degree, what they pay, and what you still need to get them.
 
-**What decides:** a need goes to feature selection if at least half of the students describe it unprompted from their own search. If none passes, we rethink the problem instead of building. The threshold is a proposal for the team to confirm.
+"Difference" compares with the services above. "Can we build it" is a judgement until a spike says otherwise.
 
-Interview notes stay out of this public repo unless anonymised (document governance, Public or private).
+### What makes us stand out
 
-## Candidate features (not decided)
+| # | Feature | What the student gets | Need | Difference | Can we build it |
+|---|---|---|---|---|---|
+| F1 | **University fit** | pick university and programme; every internship shows fits, too short or not stated; a countdown says when to start applying | N2 | **strong**: none found | spike S3 |
+| F2 | **Allowance made clear** | amount on every card, or a plain "not stated"; CS medians by role and city; a mark when it is under the RM600 MySIP level for degree students | N1 | **medium**: SuperJobs has medians for all fields | spikes S1, S2 |
+| F3 | **Skill gap** | compare my skills with this posting, and with what most CS postings ask; a list of what to learn next | N3 | **medium**: SheCodes matches skills, but not for the Malaysian market as a whole | spike S2 |
+| F4 | **Posting check** | warns when a posting hides its length, allowance or real tasks, and gives questions to ask the company | N4 | **strong if true**: none seen, but not searched for specifically | spike S2 |
 
-What each need could turn into; only needs that pass validation move on.
+### What the site needs to be useful
 
-| Need | Candidate feature |
-|---|---|
-| N1 | Allowance shown or marked "not stated" on every listing; medians by role and city |
-| N2 | Filter by university requirement: minimum weeks, start date, latest date to apply |
-| N3 | Skills checklist per role from real postings; a project page to show employers |
-| N4 | Short structured reviews from past interns: real tasks, supervisor, allowance |
-| N5 | CS-only listings that link to the original posting |
-| N6 | Personal application tracker with reminders |
-| N7 | Interview experiences written by students |
-| N8 | Employer posting page for quota places |
+| # | Feature | What the student gets | Need | Difference | Can we build it |
+|---|---|---|---|---|---|
+| F5 | **CS internship list** | only software, data, AI, network and security internships; filter by role, city and length; links to the original posting | N5 | weak alone, but F1 to F4 depend on it | spike S1 |
+| F6 | **Application tracker** | saved, applied, interview, offer; reminders; when to follow up | N6 | weak | yes, ordinary web work |
 
-## Feasibility spikes (after features are chosen)
+### Attractive, for later
 
-One spike per risky question, run with the team-prototype skill in a task of its own. Skip any whose feature is dropped.
+| # | Feature | What the student gets | Need | Difference | Can we build it |
+|---|---|---|---|---|---|
+| F7 | Practice interview | questions made from the chosen posting, with feedback on answers | N7 | weak: many AI tools exist | spike S4; may need a paid AI service |
+| F8 | Question bank | original practice questions by topic, plus questions students submit | N7 | medium if Malaysian | yes for our own questions; submissions need users |
+| F9 | Resume check | what is missing for a CS internship | N3 | weak: Hiredly and SuperJobs offer resume tools | yes; may need a paid AI service |
+| F10 | Intern reviews | real tasks, supervision, allowance, would you go again | N4 | strong if filled | the code is easy, getting reviews is hard |
+| F11 | Project showcase | a page of projects to send to employers | N3 | weak: GitHub and Kabel | yes |
+| F12 | Employer posting | companies post directly, including 1:3 quota places | N8 | weak: MyNext is the official channel | the code is easy, getting companies is hard |
 
-| Spike question | Serves | If yes | If no |
-|---|---|---|---|
-| Can we get at least 50 current Malaysian CS internships from sources whose terms allow it? | N1, N5 | listings are automatic or links | hand-curated or employer-posted |
-| Can length, start date and allowance be read reliably from posting text (for example 9 of 10 correct on 50 postings)? | N1, N2, N3 | extract automatically | a form or manual entry |
-| Can the rules of 5 universities be put in one simple structure? | N2 | build the filter | show links to each university's page |
+**Proposed first version:** F5 as the base, F1 and F2 as the reason to come, F4 as a small addition from the same data. F3 next. F6 if time allows.
 
-- Early signal for the first spike: JobStreet and NodeFlair refused simple automated page requests (HTTP 403) on 2026-12-22, while SuperJobs and the UM FCSIT portal answered. This says nothing about permission; terms must be read first.
-- Whether students would write reviews or interview experiences (N4, N7) is a question about people, so ask it in interviews instead of a spike.
-- A tracker, a checklist or a form is ordinary web work and needs no spike.
+## Feasibility spikes
+
+Each spike answers one question with throwaway code and follows the team-prototype skill, in a task of its own. In this order, because the later ones need the postings from S1.
+
+| # | Question | Serves | Passes when | If it fails |
+|---|---|---|---|---|
+| S1 | Can we get enough current Malaysian CS internships from sources whose rules allow it? | F5 and all others | at least 50 open postings from at least 2 permitted sources | hand-curated list or employers post (F12) |
+| S2 | Can length, allowance and skills be read correctly from posting text? | F2, F3, F4 | at least 9 of 10 correct on 50 postings checked by hand, "not stated" included | manual entry, or drop F3 |
+| S3 | Do the CS rules of 5 universities fit one simple structure, and can a posting be judged against them? | F1 | all 5 fit, each with an official source, and 20 postings are judged correctly | show each university's page without judging |
+| S4 | Are generated interview questions good enough to practise with? | F7 | proposed only if F7 is chosen | use F8 |
+
+- Early signal, S1: JobStreet and NodeFlair refused simple automated requests (HTTP 403) on 2026-12-22; SuperJobs and the UM FCSIT portal answered, and their robots.txt files allow general crawling (SuperJobs blocks its API and some search addresses). Robots.txt is not the same as permission to republish, so S1 reads each site's terms first.
+- Early signal, S3: UTM, UPM and APU publish their CS lengths openly (20, 24 and 16 weeks).
+- S1 to S3 need no paid service or sign-up as planned.
+
+## Later: check demand with students
+
+Not possible now. Until it is, treat the feature order as a guess. Cheapest first step when conditions allow: show the first version to a few CS students and watch which feature they use.
 
 ## Risks
 
@@ -141,9 +152,9 @@ One spike per risky question, run with the team-prototype skill in a task of its
 
 ## Open questions
 
-1. Which side first: students only, or employers too (N8)?
-2. Who runs the interviews, and with students from which universities?
-3. Is the "at least half unprompted" threshold right?
+1. Is university fit (F1) the main reason to come, or should another feature lead?
+2. Which 5 universities go first in S3?
+3. Is the first version F5, F1, F2 and F4, or fewer?
 
 ## Sample
 
