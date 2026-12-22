@@ -24,7 +24,8 @@ Each check is listed as: name, command, what it proves, when to run it.
   - every `docs/agents/*.md` and `docs/design/*.md` file is reachable from AGENTS.md by following links through those files (it need not be linked from AGENTS.md directly);
   - AGENTS.md stays within its size cap (4500 bytes), so detailed rules move down instead of piling up in the root;
   - `docs/progress/current-status.md` stays a short snapshot (sections in order, line and item limits, links exist; rules in [planning.md](planning.md), Current status);
-  - the project profile stays a fact sheet: at most 60 lines, with a `verified:` line.
+  - the project profile stays a fact sheet: at most 60 lines, with a `verified:` line;
+  - every decision document and progress record carries valid frontmatter (keys, type per folder, status per type, date, task in the task index, supersede links, progress heading; rules in [document-governance.md](document-governance.md#frontmatter)), except the files listed in `FRONTMATTER_BASELINE`, a list that may only shrink.
 - Static discovery evidence only: it does not prove that a host loads these files.
 - Run: after creating, moving, renaming or deleting a doc, after editing AGENTS.md or `docs/agents/`, and after updating `docs/progress/current-status.md`.
 
