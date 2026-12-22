@@ -1,6 +1,6 @@
 ---
 type: experiment
-status: not tested
+status: refutes
 date: 2026-12-22
 task: INT-09
 scope: Whether posting text can be split into the columns of the job evidence table, and whether that needs an AI service
@@ -33,4 +33,42 @@ Serves feature F3 (job evidence table), and the length and allowance fields of F
 
 ## Result
 
-Not run yet.
+Run once on 2026-12-22. **Verdict: refutes.** Plain rules alone do not reach 90% on every column. They come close enough to do the first sort, with the student correcting it.
+
+18 postings from the roles S1 counted (8 companies): 6 to write the rules from, 12 that count (394 scored lines).
+
+| Measure, on the 12 postings that count | Found | Shown right | 90% reached |
+|---|---|---|---|
+| Must-have skills (`must`) | 60 of 61 (98%) | 60 of 72 (83%) | no |
+| Results to deliver (`deliver`) | 71 of 71 (100%) | 71 of 75 (95%) | yes |
+| Nice-to-have (`nice`) | 19 of 24 (79%) | 19 of 23 (83%) | no |
+| Length | 11 of 12 postings (92%) | | yes |
+| Allowance | 12 of 12, all "not stated" | | not really tested |
+
+All lines together: 374 of 394 right (95%); the baseline gets 60%. That is 20 wrong lines, fewer than 2 per posting on average. The four postings from companies the rules had never seen did about as well (94%).
+
+### Where it went wrong
+
+- Benefits written like requirements or duties ("Hands-on experience in deployment"): 6 lines.
+- A heading the rules did not know ("Nice to Haves"): 3 lines; optional items worded unusually ("highly valued"): 2 lines.
+- Sub-headings taken for skills: 5 lines.
+- Length requirements placed under skills, a closing sentence, and one line that is required but also mentions an advantage: 4 lines.
+- Length missed once: "preferably 6 months".
+
+### What this means for F3
+
+- Recommended: the rules sort first, the student moves a wrong line with one tap. The table shows the posting's own lines, so nothing is invented and mistakes are easy to see. No AI service, no cost per use, and the text stays on our server.
+- An AI model stays an option if students find the correcting tiresome. It was not tested; that needs the requester's word.
+- None of the 18 postings states an allowance amount, so "not stated" plus a question to ask is the usual case for F2 and F4.
+
+### Not covered
+
+- **Repeated requirements across 3 postings** were in the contract but the rules were frozen without a way to count them, so this is not measured. By hand, in the three data postings that count, SQL and Python appear in all three.
+- The answers were written by the same agent that wrote the rules, after the rules were frozen. No member has checked them.
+- 16 lines were left out of the score as ambiguous: role summaries and "who may apply".
+- These postings come from recruiting systems with clear headings and bullets, all in English. Text pasted from LinkedIn, or postings in Malay or Chinese, may be messier; not tested.
+- Eight of the 12 counted postings come from companies that also appear in the practice set, some with near-identical text.
+
+### Departures from the contract
+
+- Only the repeated-requirements measure above was missed. The rules ran once on the counted postings and were not changed afterwards.
