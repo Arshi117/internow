@@ -19,6 +19,40 @@ Document types, locations and one owner per rule. AGENTS.md links here when a do
 
 This table is the one owner of where each kind of document goes. A new kind (visual rules in `DESIGN.md`, assets, reports) gets a row from the task that first needs it. Folder README.md files give one line each for readers browsing the repo; keep them in step with this table.
 
+### Frontmatter
+
+Every decision document (intent, product, architecture, experiment conclusion) and every progress record starts with a frontmatter block, so one search for a task ID or a status finds the documents. The document-authority check enforces it ([validation.md](validation.md)).
+
+```yaml
+---
+type: product
+status: draft
+date: 2026-12-22
+task: INT-07
+scope: What v1 promises, leaves out and shows on each screen
+topics: [onboarding, offline]
+supersedes: 2026-11-30-product-v1.md
+---
+```
+
+| type | Folder | status |
+|---|---|---|
+| intent | docs/intent | draft, proposed, confirmed, compiled, superseded |
+| product, product-spec | docs/product, its subfolders included | draft, proposed, approved, superseded |
+| architecture | docs/architecture | draft, proposed, accepted, superseded |
+| experiment | docs/architecture/prototype | supports, refutes, inconclusive, not tested (the verdict) |
+| progress | docs/progress, except README.md and current-status.md | in progress, done (as in the task index) |
+
+- Required: `type`, `status`, `date`, `task`, `scope`, `topics`.
+- `status: draft` marks a document under [draft review](#draft-review); the other statuses come after its approval.
+- `date`: the day it was written (a progress record: the day it was completed), as YYYY-MM-DD, the same date as the file name when the name starts with one.
+- `task`: the task that wrote it, exactly as in the task index.
+- `scope`: one line saying what it decides or records. `topics`: at least one short lowercase word.
+- `supersedes`: the document it replaces, if any. `superseded_by`: required once `status` is `superseded`. Both are paths relative to the document's folder.
+- A progress record's first heading is `# <task> · <title as in the task index>`.
+- When a later document changes part of an accepted one without replacing it, the accepted text is not edited and its status stays; add one quoted line right under its frontmatter: `> <task> (<date>): <what changed>; see <link to the document that now holds it>.`
+- Add no other required key unless it protects a decision or hand-off fact that commits, checks and existing docs do not.
+
 ### Public or private
 
 The repo is public: anything committed or pushed, on any branch, can be read by anyone. Before committing a file or a change that may be private, ask the requester where it goes; commit nothing of it until they answer.
@@ -66,9 +100,9 @@ A member-facing document is reviewed as a draft pull request, so every member ca
 - Covers: creating or changing a member-facing document in `docs/intent/`, `docs/product/`, `docs/plans/` or `docs/research/`, or any other document under `docs/` written for members.
 - Does not cover: progress records and `current-status.md` (rules in [planning.md](planning.md)), `docs/plans/task-index.md` (generated), agent-facing docs (`AGENTS.md`, `docs/agents/`, `.claude/skills/` and its copy `.agents/skills/`, folder READMEs) and code.
 - Steps:
-  1. Write the draft in the task branch under its final name in `docs/`, with `State: draft` at its top. Commit, push, and open a draft pull request (or add it to the task's open one). Give the requester the pull request link and, for a change, the sections that changed.
+  1. Write the draft in the task branch under its final name in `docs/`, marked as a draft: `status: draft` in its frontmatter when its type allows it ([Frontmatter](#frontmatter)), otherwise a `State: draft` line at its top (below the frontmatter, if any). Commit, push, and open a draft pull request (or add it to the task's open one). Give the requester the pull request link and, for a change, the sections that changed.
   2. Revise in the same branch while the requester asks for changes in chat or members comment on GitHub; push each revision.
-  3. The draft is approved when its decider says so ([team.md](team.md)); record it under Decisions in the progress record and change `State: draft` to the doc's next state.
-- A pull request is not merged while a document in it still says `State: draft`.
+  3. The draft is approved when its decider says so ([team.md](team.md)); record it under Decisions in the progress record and change the draft mark to the doc's next state (for frontmatter: intent `proposed`, product `approved`, architecture `accepted`).
+- A pull request is not merged while a document in it still says `status: draft` or `State: draft`.
 - Approving a draft only approves the file. It does not confirm any R-item in it; that still needs "confirm R-xx to R-yy" (AGENTS.md).
 - Comments from other members are input, not approval, unless they are the decider.

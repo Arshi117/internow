@@ -10,3 +10,5 @@ Claim a new ID with `python3 scripts/task_id.py claim --title … --slug …` ([
 | INT-03 | Record GitHub protections | `claude/int-03-github-protections` | Arshi117 | 2026-12-16 | done |
 | INT-04 | Codex support for team skills | `claude/int-04-codex-skills` | Arshi117 | 2026-12-16 | done |
 | INT-05 | Project phases, research first | `claude/int-05-project-phases` | Arshi117 | 2026-12-16 | done |
+| INT-06 | Product research: Malaysian CS internship market | `claude/int-06-market-research` | Arshi117 | 2026-12-17 | in progress |
+| INT-07 | Doc frontmatter standard | `claude/int-07-doc-frontmatter` | Arshi117 | 2026-12-22 | done |
