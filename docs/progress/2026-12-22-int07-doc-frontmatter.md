@@ -1,6 +1,6 @@
 ---
 type: progress
-status: in progress
+status: done
 date: 2026-12-22
 task: INT-07
 scope: Adopt the doc frontmatter standard and enforce it in the document-authority check
@@ -21,6 +21,7 @@ topics: [docs, checks, frontmatter]
 
 - Arshi117, 2026-12-22, on the `State: draft` difference: "加入 status: draft（推荐）" (decision documents use `status: draft`; research and plans keep `State: draft`).
 - Arshi117, 2026-12-22, on the task index only being regenerated at done: "认领后立即生成（推荐）" (regenerate the index in the task branch right after claiming).
+- Arshi117, 2026-12-22, sign-off: "完成".
 
 ## Problems met
 
@@ -39,4 +40,4 @@ topics: [docs, checks, frontmatter]
 
 ## Next step
 
-- Requester decides whether the task is done.
+- Decide whether to backfill frontmatter into the baseline records; INT-06 adds frontmatter to its progress record before it merges.
