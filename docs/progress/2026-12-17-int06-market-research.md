@@ -43,15 +43,15 @@ topics: [research, internship, needs]
 - `python3 scripts/check.py`: all checks pass on v2 (2026-12-22).
 - `python3 scripts/check.py`: all checks pass on v3 (2026-12-22).
 - `python3 scripts/check.py`: all checks pass on v4 (2026-12-22).
-- Not run: interviews (postponed) and spikes S2, S3 and S5; S1 ran as INT-08.
+- Not run: interviews (postponed) and spikes S3 and S5; S1 ran as INT-08 and S2 as INT-09.
 
 ## Still open
 
 - Team reads the research draft; Arshi117 approves it.
-- Spikes S2 and S3; S5 once someone has real confirmation emails.
+- Spike S3; S5 once someone has real confirmation emails.
 - Demand is not checked with students; postponed until the team can.
 - Two unchecked platforms: NodeFlair, GradMalaysia.
 
 ## Next step
 
-Spike S2 (job evidence table) in a task of its own, then S3; phase 2 (team-clarify-intent) uses their results.
+Spike S3 (university rules) in a task of its own; phase 2 (team-clarify-intent) uses the spike results.
