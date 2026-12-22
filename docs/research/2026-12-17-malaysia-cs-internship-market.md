@@ -1,85 +1,150 @@
 State: draft
 
-# Malaysia CS internship market — desk research v1
+# Malaysia CS internship market: needs first (desk research v2)
 
-Task: INT-06. Date: 2026-12-17. Method: desk research from public web sources only (no student interviews yet). Every finding cites its source; a claim with no source is marked **Hypothesis**.
+Task: INT-06. First written 2026-12-17, reworked 2026-12-22. Method: desk research from public web sources only; no student or employer has been interviewed yet. Every finding cites its source; a claim with no source is marked **Hypothesis**.
 
-## Question
+## Question and order of work
 
-Is there a problem worth solving for **Malaysian local students applying for computer-science-related internships**, and what already serves them?
+What does the Malaysian market need around internships for **local students applying for computer-science-related roles**? "Need" has two sides: what employers want from interns, and what students need to find and get through a placement.
 
-Product idea as the requester (Arshi117) stated it: one website that helps these students find internships, prepare their resume and interviews, read company reviews and intern experiences, collect internship interview questions found online, and track their applications.
+The order set by the requester (2026-12-22): find the needs, then decide the website's features, then check with a small spike whether they can be built. So this document lists needs and candidate features; it chooses no feature.
 
-## Key findings
+## Answer in short
 
-### 1. Internship is often a graduation requirement, not an option
+1. **Demand is large and forced.** 250,000 to 280,000 students a year must complete an internship or work-based learning; since 1 June 2026 employers of expatriates must offer places too.
+2. **Best-supported needs:** knowing the allowance before applying, matching the placement length to what employers want, and proving practical skill rather than grades.
+3. **Weakly supported:** needing interview questions, company reviews or an application tracker. These are part of the original idea, but we found no Malaysian evidence that students rank them high.
+4. **Biggest hole:** no source found asks Malaysian CS students what is hardest. Interviews (below) should come before choosing features.
 
-- UTM's Bachelor of Computer Science requires at least 20 weeks of industrial training, taken in the semester before the final one ([UTM Computing](https://comp.utm.my/industrialtraining/?p=43)).
-- Universiti Malaya calls industrial training a compulsory subject; duration depends on the programme ([UM CITRA FAQ](https://citra.um.edu.my/faq-students)).
-- Durations and rules differ by university and faculty (12 weeks at Monash Malaysia engineering, 4–6 months at a UMK faculty) ([Monash](https://www.monash.edu.my/engineering/industry-and-partnerships/industrial-training), [UMK guidelines](https://fsb.umk.edu.my/download/download/LATIHAN%20INDUSTRI%20GUIDELINES%202nd%20Edition_new.pdf)).
-- A student who fails to get a placement may stay longer at university or not graduate; during Covid some students gave up after repeated rejections ([The Sun via PressReader, 2021](https://www.pressreader.com/malaysia/the-sun-malaysia/20210721/281487869368691), [Malaysiakini, 2020](https://www.malaysiakini.com/news/533094)).
+## Side A: what employers want
 
-**So what:** demand is forced and recurring every semester; deadlines and requirements are set per university, which a generic job board does not model.
+### How many places
 
-### 2. Pay: no general legal minimum, but a new policy sets one for many employers
+- TalentCorp says 250,000 to 280,000 students need a placement each year ([TalentCorp](https://www.talentcorp.com.my/1to3policy/)). This covers all fields; no CS-only figure was found.
+- **1:3 Internship Policy**, full implementation from 1 June 2026: 3, 2 or 1 intern places per expatriate, by Employment Pass category; at least 10 weeks, paid at least RM500 a month depending on study level. Companies can ask for a cap of 2% of their workforce, and for exemptions, including some digital-sector companies with tax exemptions ([TalentCorp](https://www.talentcorp.com.my/1to3policy/)).
+- TalentCorp estimates over 100,000 places a year if the ratios are applied; companies have 12 months from notification to hire, and missing the quota counts against later Employment Pass approvals ([TalentCorp FAQ, Apr 2026](https://www.talentcorp.com.my/images/uploads/editor/files/FAQ_1.3%20Internship%20Policy_updateApril2026.pdf)). That is an official estimate, not places counted.
+- SMEs can claim RM2,000 per intern under the LiKES grant for internships of at least 4 months from 1 March 2026 ([SuperJobs, citing TalentCorp](https://superjobs.my/resources/internship-allowance-malaysia)).
 
-- No general mandatory internship allowance in Malaysian law; universities say allowance is the employer's choice ([UM referral letter](https://careerportal.fsktm.um.edu.my/downloads/sticky_27_Referral_Letter.pdf), [UMK guidelines](https://fsb.umk.edu.my/download/download/LATIHAN%20INDUSTRI%20GUIDELINES%202nd%20Edition_new.pdf)).
-- Government agencies: RM5/hour, 8 hours a day, at most 90 working days, subject to allocation ([MyGov portal](https://www.malaysia.gov.my/en/categories/school--education/industrial-training)).
-- **1:3 Internship Policy**: employers holding Employment Pass approvals must take Malaysian interns; placements at least 10 weeks, at least RM500/month (diploma) or RM600/month (other full-time students). Mandatory from 1 June 2026 after pilot extensions ([EY, Feb 2026](https://globaltaxnews.ey.com/news/2026-0362-malaysia-extends-the-internship-policy-pilot-phase-until-31-march-2026), [EY, Apr 2026](https://taxnews.ey.com/news/2026-0828-malaysia-further-extends-the-internship-policy-pilot-phase-until-31-may-2026), [Fragomen](https://www.fragomen.com/insights/malaysia-new-internship-policy-to-require-employers-with-employment-pass-employees-to-hire-interns.html)). Many tech employers hire expatriates, so this likely adds tech internship slots (**Hypothesis**).
-- Advertised software / AI intern allowances on JobStreet range roughly RM600–RM1,800 a month ([JobStreet listings](https://my.jobstreet.com/full-stack-developer-intern-jobs-in-information-communication-technology/engineering-software/full-time)); Indeed's software engineer intern average is about RM1,410 a month ([Indeed](https://malaysia.indeed.com/salaries/software-engineer-Salaries)). Small samples, not a survey.
-- A blog claims Budget 2027 raises the minimum to RM2,000 from June 2027; no official source found — unverified ([DataOn](https://dataon.com/en-my/blog/intern-allowance-malaysia/)).
+**So what:** some employers now need interns to stay compliant, so employers may be a second user group (**Hypothesis**; no source shows they struggle to find CS interns).
 
-**So what:** allowance is a big unknown for students and varies a lot; clear allowance data per listing is a possible differentiator.
+### What they ask for
 
-### 3. What already exists
+A hand-picked sample of 11 Malaysian software intern postings from 2025 and 2026 (listed under Sample). It is small and leans towards larger companies, so read the counts as a direction, not market shares.
 
-| Service | Who runs it | What it gives interns | Gap for CS students (assessment) |
+| Asked for or named in the posting | Postings (of 11) |
+|---|---|
+| JavaScript, TypeScript or Node.js | 9 |
+| React (required or a plus) | 8 |
+| Databases or SQL | 5 |
+| Building or using APIs | 5 |
+| Git or version control | 4 |
+| AI work or AI tools | 4 |
+| Internship length stated | 7: three want about 6 months, two say up to 6 months, one 3 to 6 months, one at least 3 months |
+| Allowance amount stated | 3, all on one university's portal (RM1,000 to RM1,030) |
+
+- In a survey with 51 Malaysian employers, 69% said finding graduates with the right skills is a major challenge and 45% cited lack of practical experience; 51% prioritise communication and collaboration ([NST, Oct 2026](https://www.nst.com.my/amp/business/corporate/2026/10/1565366/nearly-seven-10-malaysian-employers-struggle-find-ai-ready)). It is about graduates in all fields, not CS interns.
+
+## Side B: what students need
+
+- **A placement in time, or graduation slips.** UTM's Bachelor of Computer Science requires at least 20 weeks ([UTM](https://comp.utm.my/industrialtraining/?p=43)); Universiti Malaya makes training compulsory, with length set by programme ([UM](https://citra.um.edu.my/faq-students)). Students without a placement risked a delay during Covid ([The Sun, 2021](https://www.pressreader.com/malaysia/the-sun-malaysia/20210721/281487869368691)).
+- **A placement that fits the field and the length.** In a 2026 study of 56 IIUM mechatronics students, many struggled to find a placement in their field and accepted mismatched companies. They asked to extend training from 10–12 weeks to three to six months, because many companies prefer longer placements, and for more university–company partnerships ([JERE 2026](https://ejournal.unimap.edu.my/index.php/jere/article/download/3017/1630/13313)).
+- **Real work and guidance.** The same study reports limited technical exposure, unclear job scope and lack of structured guidance as recurring themes, although overall satisfaction was high.
+- **Knowing the allowance.** On SuperJobs only 528 of 2,122 open internships (25%) showed an allowance in October 2026. The median was RM950 overall and RM925 for IT (30 listings; middle half RM762 to RM1,144) ([SuperJobs](https://superjobs.my/resources/internship-allowance-malaysia)). No general legal minimum exists.
+- **Being paid at all.** 68.6% of graduates who interned had a paid internship in 2019, up from 56.2% in 2010 ([Taylor's University, 2024](https://university.taylors.edu.my/en/student-life/news/2024/unpaid-and-unprotected-the-plight-of-interns-in-malaysia.html)).
+- **Getting an answer.** Silence after applying is a complaint named by Kabel, which sells a fix for it ([Kabel](https://kabel.my/students-graduates/find-internships/top-internship-platforms-in-singapore-malaysia-a-2026-comparison/)). No independent Malaysian figure was found.
+- **Applying early enough.** A coding school says intakes cluster around June–August and January–March, and advises applying three to four months ahead ([Sigma School](https://sigmaschool.co/careers/software-engineer-internship-malaysia)). One commercial source.
+
+The student studies found cover mechatronics or other fields, not CS.
+
+## Needs, ranked by evidence
+
+| # | Need | Who has it | Evidence today | Already served by |
+|---|---|---|---|---|
+| N1 | See allowance before applying | students | **Medium**: 25% of SuperJobs listings show it, 3 of our 11 postings | SuperJobs publishes medians |
+| N2 | Match university length and dates to what the employer wants | both | **Medium**: university rules, posting lengths, IIUM study | none found |
+| N3 | Prove practical skill without work experience | both | **Medium**: employer survey, posting requirements | Kabel (company projects) |
+| N4 | Know whether the work is real and in the field | students | **Medium-low**: IIUM study, not CS | Glassdoor, thinly |
+| N5 | Find CS internships without checking many sites | students | **Low**: many sites exist; no evidence that this hurts | JobStreet, Hiredly, MyNext, SuperJobs and others |
+| N6 | Hear back, or know where an application stands | students | **Low**: one vendor's claim | Kabel (direct chat) |
+| N7 | Prepare for interviews at Malaysian employers | students | **Low**: content is thin, but no evidence of demand | Glassdoor, LeetCode, Taro, thinly |
+| N8 | Fill an intern quota on time | employers | **Low**: the obligation is documented, the difficulty is not | MyNext |
+
+## What already exists
+
+| Service | What it gives interns | Limit for CS students (assessment) |
+|---|---|---|
+| JobStreet, Indeed, LinkedIn | many listings, some allowances | all fields; no university requirements |
+| Hiredly | Malaysian job portal, CV building, AI matching ([Hiredly](https://my.hiredly.com/llms.txt)) | all fields |
+| **Kabel** (new in v2) | hires early talent through real company projects; names tech companies as customers ([Kabel](https://kabel.my/)) | closest to N3; no allowance data or university rules seen |
+| **SuperJobs** (new in v2) | 2,122 open internships and published allowance medians in October 2026 ([SuperJobs](https://superjobs.my/resources/internship-allowance-malaysia)) | closest to N1; all fields |
+| MyNext (TalentCorp) | the channel for 1:3 policy places ([mynext](https://www.mynext.my/about)) | reported as partly malfunctioning in July 2026 ([JETRO](https://www.jetro.go.jp/ext_images/jetro/overseas/my_kualalumpur/platform/202607-2.pdf)) |
+| MyFutureJobs (SOCSO) | national portal including industrial training ([MyGov](https://www.malaysia.gov.my/en/digital-services/myfuturejobs-industrial-job-and-training-application)) | general jobs |
+| University portals | company lists and postings, some with allowances ([UM FCSIT](https://careerportal.fsktm.um.edu.my/job/1387)) | one university each |
+| Glassdoor, LeetCode, Taro | interview experiences and reviews ([Glassdoor, Grab](https://www.glassdoor.sg/Interview/Grab-Interview-Questions-E958580.htm)) | few Malaysian intern entries |
+
+Glints describes internships and graduate jobs in Malaysia on its own page ([Glints](https://employers.glints.my/recruitment)), and Ricebowl lists internships ([Ricebowl](https://www.ricebowl.my/about)); both come from search results only and were not checked for CS listings. NodeFlair and GradMalaysia are still unchecked.
+
+**Change from v1:** v1 guessed that combining listings, interview questions, reviews and a tracker was the gap. That was the original feature list, not a proven need, so it is withdrawn as a conclusion.
+
+## Validation: talk to students before choosing features
+
+1. **Students:** 8 to 12 Malaysian CS students who looked for an internship in the past year, from public universities, private universities and polytechnics. Ask about what happened, not whether they like our idea:
+   - Tell me about your last search, from the first step to the offer. Which sites did you use?
+   - What took the most time? Where did you nearly give up?
+   - What did you not know before applying that you wish you had known?
+   - How did your university's dates and rules affect which companies you could take?
+   - How did you prepare for interviews, and what did you keep track of, and where?
+   - At the end: rank N1 to N7 by how much each one cost you.
+2. **Employers:** 3 to 5 people who hire software interns: how they find them, why they reject them, whether quota or length is a problem (N2, N3, N8).
+3. **University coordinators:** 2 or 3: what students most often get wrong.
+
+**What decides:** a need goes to feature selection if at least half of the students describe it unprompted from their own search. If none passes, we rethink the problem instead of building. The threshold is a proposal for the team to confirm.
+
+Interview notes stay out of this public repo unless anonymised (document governance, Public or private).
+
+## Candidate features (not decided)
+
+What each need could turn into; only needs that pass validation move on.
+
+| Need | Candidate feature |
+|---|---|
+| N1 | Allowance shown or marked "not stated" on every listing; medians by role and city |
+| N2 | Filter by university requirement: minimum weeks, start date, latest date to apply |
+| N3 | Skills checklist per role from real postings; a project page to show employers |
+| N4 | Short structured reviews from past interns: real tasks, supervisor, allowance |
+| N5 | CS-only listings that link to the original posting |
+| N6 | Personal application tracker with reminders |
+| N7 | Interview experiences written by students |
+| N8 | Employer posting page for quota places |
+
+## Feasibility spikes (after features are chosen)
+
+One spike per risky question, run with the team-prototype skill in a task of its own. Skip any whose feature is dropped.
+
+| Spike question | Serves | If yes | If no |
 |---|---|---|---|
-| JobStreet, Indeed, LinkedIn | private, all-industry | many intern listings, some allowance ranges | not intern- or CS-specific; no university requirements, no interview prep |
-| Hiredly | private, Malaysian | job portal, CV building, AI matching; employers post internships free (3 tokens/month); claims 1.2–1.3M job seekers ([Hiredly llms.txt](https://my.hiredly.com/llms.txt), [Hiredly promo](https://hub.hiredly.com/postinternship)) | closest local competitor; all fields, no CS interview prep found |
-| MyNext | TalentCorp (government) | national internship platform; profile-based matching, MySIP placements, internship management, 360° review ([mynext about](https://www.mynext.my/about), [mynext article](https://www.mynext.my/articles/view/A-look-into-mynext)) | the channel for 1:3 policy interns; July 2026 report says not fully integrated and malfunctioning ([JETRO, Jul 2026](https://www.jetro.go.jp/ext_images/jetro/overseas/my_kualalumpur/platform/202607-2.pdf)) |
-| MyFutureJobs | SOCSO (government) | national job portal incl. industrial training placements; satellite centres at institutions ([MyGov](https://www.malaysia.gov.my/en/digital-services/myfuturejobs-industrial-job-and-training-application), [Bernama](https://bernama.com/misc/rss/news.php?id=2551778)) | general jobs; not CS-focused |
-| University career portals | each faculty | company lists, some with CGPA thresholds and allowances ([UM FSKTM list](https://intra.fsktm.um.edu.my/LatihanIndustri/senaraiSyarikat.php)) | one university only; often behind student login |
-| Glassdoor, LeetCode discuss, Taro | private, global | interview experiences and questions, company reviews ([Glassdoor Grab interviews](https://www.glassdoor.sg/Interview/Grab-Interview-Questions-E958580.htm)) | Malaysian intern entries are sparse and anecdotal |
-| Fairs (e.g. TalentCorp GBS Internship Fair) | government + universities | 500+ openings to 5,000+ students in one day ([Business Today, Jun 2026](https://www.businesstoday.com.my/2026/06/25/talentcorp-connects-students-with-500-internship-opportunities/)) | one-off events; no follow-up tracking |
+| Can we get at least 50 current Malaysian CS internships from sources whose terms allow it? | N1, N5 | listings are automatic or links | hand-curated or employer-posted |
+| Can length, start date and allowance be read reliably from posting text (for example 9 of 10 correct on 50 postings)? | N1, N2, N3 | extract automatically | a form or manual entry |
+| Can the rules of 5 universities be put in one simple structure? | N2 | build the filter | show links to each university's page |
 
-Not checked yet: Glints, NodeFlair, Ricebowl, GradMalaysia, MauKerja — searches returned nothing usable.
+- Early signal for the first spike: JobStreet and NodeFlair refused simple automated page requests (HTTP 403) on 2026-12-22, while SuperJobs and the UM FCSIT portal answered. This says nothing about permission; terms must be read first.
+- Whether students would write reviews or interview experiences (N4, N7) is a question about people, so ask it in interviews instead of a spike.
+- A tracker, a checklist or a form is ordinary web work and needs no spike.
 
-### 4. Interview preparation for Malaysian CS interns
+## Risks
 
-- Reported Grab Malaysia intern processes: online coding test (Codility) first, then a small take-home build (e.g. a FastAPI app), and project-based HR screening; others mention DSA and light system design ([Glassdoor](https://www.glassdoor.sg/Interview/Grab-Interview-Questions-E958580.htm), [Taro](https://www.jointaro.com/interviews/companies/grab/experiences/software-engineerinternship-kuala-lumpur-june-22-2024-accepted-offer-positive-e07f9044/)).
-- Data for other Malaysian employers (Shopee, Petronas Digital, banks, local SMEs) was generic or missing ([Indeed Shopee guide](https://sg.indeed.com/career-advice/interviewing/shopee-interview)).
+- **Copying from other sites.** Glassdoor's terms restrict copying its content ([terms](https://glassdoor.com/about/terms.htm)); terms of job boards and LeetCode were not checked. Safer: student submissions, original text, links. Not legal advice.
+- **Personal data.** Resumes and application records fall under the PDPA, whose 2024 amendment adds breach notification and processor duties ([Baker McKenzie](https://insightplus.bakermckenzie.com/bm/data-technology/malaysia-personal-data-protection-amendment-act-2024-to-come-into-force)). Storing less lowers the risk.
+- **Cold start.** N4 and N7 need many contributors before they are useful.
+- **Funded competitors.** Competing on listings alone (N5) is hard.
 
-**So what:** Malaysia-specific, company-specific intern interview data is thin — a real content gap, but also a cold-start problem.
+## Open questions
 
-### 5. Student pain points
+1. Which side first: students only, or employers too (N8)?
+2. Who runs the interviews, and with students from which universities?
+3. Is the "at least half unprompted" threshold right?
 
-- No current Malaysian survey on internship-search difficulty was found. A UK survey of 75 students found only 17% called the search easy; complaints: unclear job descriptions, opaque recruitment, finding roles that match career goals ([ISE](https://ise.org.uk/knowledge/insights/473/the_problem_of_finding_an_internship/)). Not Malaysian — use only as a hint.
-- **Hypotheses to test with students** (not evidence yet): students juggle many sites and spreadsheets; allowance and real work content are unclear before applying; they do not know their university's exact requirements and deadlines; they lack Malaysia-specific interview questions; reviews of SMEs as internship hosts barely exist.
+## Sample
 
-## Risks found
-
-- **Collecting interview questions from other sites.** Glassdoor's terms restrict copying its content for a competing service, and it discourages scraping ([Glassdoor terms](https://glassdoor.com/about/terms.htm), [ScrapeOps](https://scrapeops.io/websites/glassdoor/)). LeetCode's terms were not checked. Copying questions in bulk is a legal risk; safer sources are student submissions, original write-ups, and links to the original pages. Needs a decision in requirements; not legal advice.
-- **Personal data.** Resumes and application records are personal data under Malaysia's PDPA; the 2024 amendment (key changes in force 1 April 2025) adds breach notification and direct duties for processors ([Baker McKenzie](https://insightplus.bakermckenzie.com/bm/data-technology/malaysia-personal-data-protection-amendment-act-2024-to-come-into-force), [Deloitte](https://www.deloitte.com/southeast-asia/en/services/consulting-risk/perspectives/my-pdpa-amendments.html)). Storing less data lowers this risk.
-- **Cold start.** Reviews and interview experiences need many contributing students before they are useful.
-- **Competing with funded platforms** (Hiredly, MyNext) on listings alone is hard; a narrow CS focus is the likely angle (**Hypothesis**).
-
-## Gap hypothesis
-
-No service found combines, for Malaysian CS students specifically: CS internship listings with clear allowance, Malaysia-specific intern interview questions and experiences, intern-focused company reviews, and an application tracker aware of university industrial-training requirements. This is a hypothesis from desk research; it needs student interviews before it becomes a requirement.
-
-## Validation plan (proposed, not run)
-
-1. Interview 8–12 Malaysian CS students who applied for internships in the past year, across public universities, private universities and polytechnics: how they searched, which sites, what was hardest, what they would pay attention to.
-2. Ask 2–3 industrial-training coordinators what students most often get wrong.
-3. Check the five unchecked platforms above.
-
-Interview notes stay out of this public repo unless anonymised (see document governance, Public or private).
-
-## Open questions for requirements (phase 2)
-
-1. Which of the five feature areas is v1? (listings, resume/interview prep, reviews, question bank, tracker)
-2. Where do listings come from: students and employers post, links out to other sites, or hand-curated?
-3. Where do interview questions come from, given the copying risk above?
-4. Is a student account needed in v1 (tracker, reviews), or can v1 work without storing personal data?
-5. Which students first: one university, all public universities, or every CS student in Malaysia?
+The 11 postings, read on 2026-12-22; several are closed: [Access Group](https://careers.ta.com/companies/the-access-group/jobs/64401489-software-intern), [Avanade](https://www.shecodes.io/jobs/software-engineer-intern-avanade-060110), [Grab](https://jobs.spacecapital.com/companies/grab-com/jobs/76603057-intern-software-engineer-fullstack), [Maxis front end](https://www.shecodes.io/jobs/fe-developer-intern-maxis-5df3c8), [Maxis back end](https://www.shecodes.io/jobs/be-developer-intern-maxis-49eaf4), [Experian](https://jobs.experian.com/job/software-engineering-intern-in-cyberjaya-malaysia-jid-6462), [BJAK](https://builtin.com/job/internship-software-engineer/7646728), [Astro](https://builtin.com/job/intern-software-engineering/7532103), and UM FCSIT portal [1224](https://careerportal.fsktm.um.edu.my/job/1224), [1387](https://careerportal.fsktm.um.edu.my/job/1387), [1389](https://careerportal.fsktm.um.edu.my/job/1389).
