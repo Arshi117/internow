@@ -136,6 +136,7 @@ Each spike answers one question with throwaway code and follows the team-prototy
 | S4 | Are generated interview questions good enough to practise with? | F7 | proposed only if F7 is chosen | use F8 |
 
 - Early signal, S1: JobStreet and NodeFlair refused simple automated requests (HTTP 403) on 2026-12-22; SuperJobs and the UM FCSIT portal answered, and their robots.txt files allow general crawling (SuperJobs blocks its API and some search addresses). Robots.txt is not the same as permission to republish, so S1 reads each site's terms first.
+- **S1 result (INT-08, 2026-12-22): fails.** Permitted sources gave 16 counted postings against 50, so F5 starts hand-curated or with employers posting; details in [pull request 7](https://github.com/Arshi117/internow/pull/7). S2 is worth less if entry is by hand; S3 is not affected.
 - Early signal, S3: UTM, UPM and APU publish their CS lengths openly (20, 24 and 16 weeks).
 - S1 to S3 need no paid service or sign-up as planned.
 
