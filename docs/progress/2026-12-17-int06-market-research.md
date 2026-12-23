@@ -18,7 +18,7 @@ topics: [research, internship, needs]
 - 2026-12-22, v3 of the same draft: interviews postponed; twelve candidate features (F1 to F12) with what sets each apart, a proposed first version, and four spikes with pass conditions (S1 to S4). Checked the CS training length at UTM, UPM and APU from their own documents; added the SheCodes job board as a competitor.
 - 2026-12-22, v4 of the same draft: features regrouped around the two focuses Arshi117 chose; job list and employer posting dropped after S1; allowance and posting check folded into the application record; ways to record applications compared, with LinkedIn's, BOSS Zhipin's and Google's own rules; LinkedIn's tracker, Simplify, Teal and Huntr added as competitors; spike S5 added.
 - 2026-12-23: S3 result (INT-10) added to v4; UM's 24 weeks now comes from its computing faculty. F1 (university fit) and the length field then dropped.
-- 2026-12-23: proof library (F11) and interview self-check (F7) added to the evidence-table focus; S4 (INT-11) cancelled.
+- 2026-12-23: proof library (F11) and interview practice with AI inside the website (F7) added; S4 by hand (INT-11) cancelled.
 
 ## Decisions
 
@@ -32,7 +32,8 @@ topics: [research, internship, needs]
 - Arshi117, 2026-12-23, F3 splits with rules first and the student corrects, and S3 uses UM, UTM, UPM, APU and MMU: "可以，开始做 S3".
 - Arshi117, 2026-12-23, no university fit (F1) and no internship length in the record: "记录他们实习时长是为什么？" and "我感觉没必要呀".
 - Arshi117, 2026-12-23, first version holds the application record, the evidence table and a proof library: "可以，开始准备 S4", answering that proposal.
-- Arshi117, 2026-12-23, interview practice without AI feedback and without S4: "不测，只做自查清单".
+- Arshi117, 2026-12-23, no S4 run by hand: "不测，只做自查清单". This was first recorded as "no AI"; Arshi117 corrected it the same day: "我们准备的题目当然要接ai，然后这些题目当然ai要判断对不对".
+- Arshi117, 2026-12-23, who pays for the AI: "那我们目前先默认由我们付费吧，等后期用户群体变大，我们再改成由用户自己付费".
 
 ## Problems met
 
