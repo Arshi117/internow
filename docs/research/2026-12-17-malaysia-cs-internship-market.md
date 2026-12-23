@@ -15,7 +15,7 @@ The order set by the requester (2026-12-22): find the needs, then decide the web
 1. **Demand is large and forced.** 250,000 to 280,000 students a year must complete an internship or work-based learning; since 1 June 2026 employers of expatriates must offer places too.
 2. **Best-supported needs:** knowing the allowance before applying, matching the placement length to what employers want, and proving practical skill rather than grades.
 3. **Weakly supported:** needing interview questions, company reviews or an application tracker. These are part of the original idea, but we found no Malaysian evidence that students rank them high.
-4. **Focus (Arshi117, 2026-12-22):** record a student's applications from every channel, then help with a job evidence table and university fit. Students keep finding jobs on LinkedIn and similar sites; we do not list jobs. The record is the way in; the evidence table and university fit are what should set us apart.
+4. **Focus (Arshi117, 2026-12-22, narrowed 2026-12-23):** record a student's applications from every channel, then help with a job evidence table. University fit was part of it and is dropped. Students keep finding jobs on LinkedIn and similar sites; we do not list jobs. The record is the way in; the evidence table is what should set us apart.
 5. **Known limit:** no source found asks Malaysian CS students what is hardest, and we have not asked them, so the feature order is a judgement, not a proven demand.
 
 ## Side A: what employers want
@@ -105,7 +105,7 @@ IDs are kept from v3, so older notes still point to the right feature.
 | # | Feature | What the student gets | Need | Difference | Can we build it |
 |---|---|---|---|---|---|
 | F6 | **Application record** | one list of every application: company, role, date, platform, status, resume version | N6 | weak alone: Simplify, Teal and Huntr track applications | spike S5 |
-| F4 | **Posting check**, now part of F6 | when a full posting is saved: length, allowance and tasks it does not state, with questions to ask the company | N4 | small addition | spike S2 |
+| F4 | **Posting check**, now part of F6 | when a full posting is saved: allowance and tasks it does not state, with questions to ask the company | N4 | small addition | spike S2 |
 | F2 | **Allowance**, now one field of F6 | the amount the posting states, or "not stated", to compare offers | N1 | none: the posting already shows it | spike S2 |
 
 How an application gets in, least effort first:
@@ -124,17 +124,17 @@ Ruled out:
 
 **Hypothesis:** company sites usually send a confirmation email, while chat-based platforms such as BOSS Zhipin do not. The resume version is probably missing from emails, so the student confirms it.
 
-### Focus 2: job evidence table and university fit
+### Focus 2: job evidence table
 
 | # | Feature | What the student gets | Need | Difference | Can we build it |
 |---|---|---|---|---|---|
 | F3 | **Job evidence table** | choose 3 real jobs; each is split into must-have skills, results to deliver, and my proof; nice-to-haves stay apart; repeated requirements stand out; one biggest gap becomes a plan for the next one to two months | N3 | **medium**: Teal and Huntr match keywords for one posting; no tool seen in two searches compares several postings by proof of work. A US career centre teaches a similar exercise by hand ([VCU](https://careers.vcu.edu/applying-and-interviewing/preparing-to-apply/gap-analysis/)) | spike S2 |
-| F1 | **University fit** | choose university and programme; each saved job shows how many weeks it is over or under the faculty's minimum, once the student confirms both lengths; a countdown says when to start applying | N2 | **strong**: none found | yes, with the student confirming (S3) |
 
 Only these 3 jobs need the full posting text, pasted by the student. Mass applications need only the basic record.
 
 ### Dropped
 
+- **F1 University fit**, and the internship length as a field of the record: not needed (Arshi117, 2026-12-23). S3 also showed that fewer than half of the CS postings state a length. The cost: N2 stays unanswered, and F3 alone has to set us apart.
 - **F5 CS internship list** and **F12 employer posting**: students already apply on large platforms (Arshi117, 2026-12-22), S1 found too few postings from permitted sources, and N5 has weak evidence. The cost: no listings to bring visitors from search.
 
 ### Later, not in the focus
@@ -149,7 +149,7 @@ Each spike answers one question with throwaway code and follows the team-prototy
 |---|---|---|---|---|---|
 | S1 | Can we get enough current Malaysian CS internships from sources whose rules allow it? | F5 | at least 50 open postings from at least 2 permitted sources | hand-curated list or employers post | **failed**: 16 of 50 ([INT-08](https://github.com/Arshi117/internow/pull/7)); F5 dropped |
 | S2 | Can posting text be split correctly into must-have skills, results to deliver and nice-to-haves, with length and allowance read or marked "not stated"? | F3, F4, F2 | at least 9 of 10 correct on about 20 postings with answers written beforehand, and no invented requirement | the student fills the table with guidance | **close, but failed** with plain rules: 95% of lines right, two of three columns under 90% ([INT-09](https://github.com/Arshi117/internow/pull/8)). Rules sort first, the student corrects (Arshi117, 2026-12-23) |
-| S3 | Do the CS rules of 5 universities fit one simple structure, and can a posting be judged against them? | F1 | all 5 fit, each with an official source, and 20 postings are judged correctly | show each university's page without judging | **failed** as an automatic verdict: 4 of 5 universities publish a length, 68 of 80 verdicts right, 9 of 22 CS postings state a length ([INT-10](https://github.com/Arshi117/internow/pull/9)). Proposed: the student confirms both lengths, the site compares |
+| S3 | Do the CS rules of 5 universities fit one simple structure, and can a posting be judged against them? | F1 | all 5 fit, each with an official source, and 20 postings are judged correctly | show each university's page without judging | **failed** as an automatic verdict: 4 of 5 universities publish a length, 68 of 80 verdicts right, 9 of 22 CS postings state a length ([INT-10](https://github.com/Arshi117/internow/pull/9)). F1 dropped |
 | S4 | Are generated interview questions good enough to practise with? | F7 | proposed only if F7 is chosen | use F8 | not needed now |
 | S5 | Can confirmation emails and LinkedIn's export be turned into correct records, without catching unrelated mail? | F6 | at least 9 of 10 correct on 20 real records, about half from company sites | save button and entry by hand | waiting for real samples |
 
@@ -170,8 +170,7 @@ Not possible now. Until it is, treat the feature order as a guess. Cheapest firs
 
 ## Open questions
 
-1. Does F1 work by the student confirming the two lengths, as S3 proposes?
-2. Which focus comes first if time is short: a simple record by hand with the evidence table, or automatic recording?
+1. Which focus comes first if time is short: a simple record by hand with the evidence table, or automatic recording?
 
 ## Sample
 

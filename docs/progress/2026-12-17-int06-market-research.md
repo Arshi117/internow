@@ -17,7 +17,7 @@ topics: [research, internship, needs]
 - Merged `origin/main` and added this record's frontmatter (INT-07).
 - 2026-12-22, v3 of the same draft: interviews postponed; twelve candidate features (F1 to F12) with what sets each apart, a proposed first version, and four spikes with pass conditions (S1 to S4). Checked the CS training length at UTM, UPM and APU from their own documents; added the SheCodes job board as a competitor.
 - 2026-12-22, v4 of the same draft: features regrouped around the two focuses Arshi117 chose; job list and employer posting dropped after S1; allowance and posting check folded into the application record; ways to record applications compared, with LinkedIn's, BOSS Zhipin's and Google's own rules; LinkedIn's tracker, Simplify, Teal and Huntr added as competitors; spike S5 added.
-- 2026-12-23: S3 result (INT-10) added to v4; UM's 24 weeks now comes from its computing faculty.
+- 2026-12-23: S3 result (INT-10) added to v4; UM's 24 weeks now comes from its computing faculty. F1 (university fit) and the length field then dropped.
 
 ## Decisions
 
@@ -29,6 +29,7 @@ topics: [research, internship, needs]
 - Arshi117, 2026-12-22, no job list: "我觉得我们岗位方面好像就没有什么必要做了。因为大家去投实习岗位的话，都是去一些大平台投，比如说领英之类的".
 - Arshi117, 2026-12-22, focus: "我觉得我们目前的功能可以主要 focus on：1. 从各方面渠道记录投递记录 2. 帮学生做岗位证据表和大学匹配".
 - Arshi117, 2026-12-23, F3 splits with rules first and the student corrects, and S3 uses UM, UTM, UPM, APU and MMU: "可以，开始做 S3".
+- Arshi117, 2026-12-23, no university fit (F1) and no internship length in the record: "记录他们实习时长是为什么？" and "我感觉没必要呀".
 
 ## Problems met
 
@@ -50,7 +51,7 @@ topics: [research, internship, needs]
 ## Still open
 
 - Team reads the research draft; Arshi117 approves it.
-- Arshi117 decides how F1 works after S3; S5 once someone has real confirmation emails.
+- S5 once someone has real confirmation emails.
 - Demand is not checked with students; postponed until the team can.
 - Two unchecked platforms: NodeFlair, GradMalaysia.
 
