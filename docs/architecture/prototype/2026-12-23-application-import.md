@@ -9,7 +9,7 @@ topics: [spike, application-record, email, linkedin]
 
 # S5: application records from emails and LinkedIn's export
 
-Serves feature F6 (application record) in the [research draft](https://github.com/Arshi117/internow/pull/5). This contract was committed before any parsing code was written and before the counted samples were read, apart from the one noted below.
+Serves feature F6 (application record) in the [research draft](https://github.com/Arshi117/internow/pull/5). This contract was committed before any parsing code was written and before the counted samples were read in full; what had been seen is listed under Samples.
 
 ## Contract
 
@@ -31,6 +31,8 @@ Nobody on the team has application emails yet, so the samples are public ones. T
 
 - The answers for A and B were written by those projects, not by us. They are frozen by checksum and are opened only after the rules are frozen.
 - One of the 16 real emails (a JobStreet confirmation) was seen while looking at the file layout. It is counted and marked.
+- **Correction, made before scoring:** more of set B had been seen than the first version of this contract said. Its case names, its list of 15 applications and one full case (a rejection) were read before the contract was written, and some words in the rules (names of test and scheduling tools) come from those names. Set B is therefore not a clean unseen set, and its score can be too high.
+- Rules frozen on 2026-12-23 before the answers were opened: SHA-256 starts with `379c73330bd805eb`.
 
 ### Measure
 
