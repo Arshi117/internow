@@ -18,6 +18,7 @@ topics: [spike, evidence-table, postings]
 ## Decisions
 
 - Arshi117, 2026-12-22, focus that this spike serves: "我觉得我们目前的功能可以主要 focus on：1. 从各方面渠道记录投递记录 2. 帮学生做岗位证据表和大学匹配".
+- Arshi117, 2026-12-23, F3 splits with rules first and the student corrects: "可以，开始做 S3", answering "证据表按“规则先分、学生修改”来定".
 
 ## Problems met
 
@@ -33,8 +34,8 @@ topics: [spike, evidence-table, postings]
 
 ## Still open
 
-- Arshi117 decides how F3 splits postings: rules with student correction, or an AI model.
+- A member checks a few of the hand-written answers.
 
 ## Next step
 
-Spike S3: do the CS rules of 5 universities fit one structure.
+Spike S3 runs as INT-10.
