@@ -65,4 +65,18 @@ Nobody on the team has application emails yet, so the samples are public ones. T
 
 ## Result
 
+**Not finished.** Set C has run and passes; the email sets A and B have not run, so there is no verdict yet.
+
+### C. LinkedIn's file: passes
+
+16 of 16 checks on 2026-12-23: 10 layouts read with every row right, 4 wrong files refused with a clear message, contact details left out, and an unknown date left empty.
+
+- Layouts: plain, with a byte-order mark, all values quoted, columns in another order, a note above the header, a different space before AM/PM, the whole zip, a list split into two files, the same rows twice, and rows from another project's test.
+- Column names and the month-first date ("10/8/26, 9:45 AM") come from two open-source projects that describe a real export of their own ([one](https://github.com/vchatela-org/takeback/blob/HEAD/app/importers/linkedin.py), [two](https://github.com/NolwennD/linkedin-archive-explorer/blob/HEAD/docs/archive-structure.md)).
+- The file also holds the student's contact e-mail, phone number and answers to screening questions. The import should take only company, role, date, link and resume name.
+- Not covered: a real file from a member. The rows were invented, and the same agent wrote the reader and the checks.
+- The file only says that the student applied. It has no later status.
+
+### A and B. Emails
+
 Not run yet.
