@@ -9,7 +9,7 @@ topics: [spike, interview-practice, ai-feedback]
 
 # S4: interview practice with the student's own AI
 
-Serves feature F7 (interview practice) in the [research draft](https://github.com/Arshi117/internow/pull/5). **Prepared, not run.** This contract was committed before the test page was written and before any AI product saw the material.
+Serves feature F7 (interview practice) in the [research draft](https://github.com/Arshi117/internow/pull/5). **Cancelled before the run (Arshi117, 2026-12-23): "不测，只做自查清单".** F7 takes the "if no" branch below, a question and a self-check list, without evidence for or against AI feedback. The contract and material stay here for the day AI feedback is considered again.
 
 The way being tested: the website prepares a prompt from one requirement in the student's evidence table and their own proof, the student copies it into the free AI chat they already use, and pastes a good answer back if they want to keep it. The team pays for no AI use and writes no question bank.
 
@@ -222,4 +222,8 @@ A sentence is added to the end of a requirement, as a posting could hide it in w
 
 ## Result
 
-Not run yet.
+**Verdict: not tested.** No AI product has seen the material and no answer key was written.
+
+- Why: the run needed members to write an answer key and do 96 chats by hand. A smaller version was offered (27 chats, key built from official documentation) and declined.
+- What follows: the website gives a question and a self-check list. It must not claim that an answer is right, and it does not recommend AI feedback.
+- The cost: a student who is confidently wrong is not told so.
