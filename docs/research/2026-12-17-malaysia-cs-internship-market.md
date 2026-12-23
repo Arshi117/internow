@@ -2,7 +2,7 @@ State: draft
 
 # Malaysia CS internship market: needs first (desk research v4)
 
-Task: INT-06. First written 2026-12-17, reworked 2026-12-22. Method: desk research from public web sources only; no student or employer has been interviewed yet. Every finding cites its source; a claim with no source is marked **Hypothesis**.
+Task: INT-06. First written 2026-12-17, reworked 2026-12-22, S3 result added 2026-12-23. Method: desk research from public web sources only; no student or employer has been interviewed yet. Every finding cites its source; a claim with no source is marked **Hypothesis**.
 
 ## Question and order of work
 
@@ -48,7 +48,7 @@ A hand-picked sample of 11 Malaysian software intern postings from 2025 and 2026
 
 ## Side B: what students need
 
-- **A placement in time, or graduation slips.** UTM's Bachelor of Computer Science requires at least 20 weeks ([UTM](https://comp.utm.my/industrialtraining/?p=43)); UPM's computer science faculty requires 24 weeks ([UPM guideline](https://fsktm.upm.edu.my/upload/dokumen/202509171021363._INDUSTRIAL_TRAINING_GUIDELINE_4TH_EDITION.pdf)) and APU at least 16 ([APU](https://www.apu.edu.my/course/bsc-hons-in-computer-science)); Universiti Malaya makes training compulsory, with length set by programme ([UM](https://citra.um.edu.my/faq-students)). Students without a placement risked a delay during Covid ([The Sun, 2021](https://www.pressreader.com/malaysia/the-sun-malaysia/20210721/281487869368691)).
+- **A placement in time, or graduation slips.** UTM's Bachelor of Computer Science requires at least 20 weeks ([UTM](https://comp.utm.my/industrialtraining/?p=43)); UPM's computer science faculty requires 24 weeks ([UPM guideline](https://fsktm.upm.edu.my/upload/dokumen/202509171021363._INDUSTRIAL_TRAINING_GUIDELINE_4TH_EDITION.pdf)) and APU at least 16 ([APU](https://www.apu.edu.my/course/bsc-hons-in-computer-science)); Universiti Malaya's computing faculty requires 24 weeks ([UM](https://careerportal.fsktm.um.edu.my/downloads/sticky_27_Referral_Letter.pdf)). Students without a placement risked a delay during Covid ([The Sun, 2021](https://www.pressreader.com/malaysia/the-sun-malaysia/20210721/281487869368691)).
 - **A placement that fits the field and the length.** In a 2026 study of 56 IIUM mechatronics students, many struggled to find a placement in their field and accepted mismatched companies. They asked to extend training from 10–12 weeks to three to six months, because many companies prefer longer placements, and for more university–company partnerships ([JERE 2026](https://ejournal.unimap.edu.my/index.php/jere/article/download/3017/1630/13313)).
 - **Real work and guidance.** The same study reports limited technical exposure, unclear job scope and lack of structured guidance as recurring themes, although overall satisfaction was high.
 - **Knowing the allowance.** On SuperJobs only 528 of 2,122 open internships (25%) showed an allowance in October 2026. The median was RM950 overall and RM925 for IT (30 listings; middle half RM762 to RM1,144) ([SuperJobs](https://superjobs.my/resources/internship-allowance-malaysia)). No general legal minimum exists.
@@ -63,7 +63,7 @@ The student studies found cover mechatronics or other fields, not CS.
 | # | Need | Who has it | Evidence today | Already served by |
 |---|---|---|---|---|
 | N1 | See allowance before applying | students | **Medium**: 25% of SuperJobs listings show it, 3 of our 11 postings | SuperJobs publishes medians |
-| N2 | Match university length and dates to what the employer wants | both | **Medium**: CS rules of 16, 20 and 24 weeks at three universities, posting lengths, IIUM study | none found in two searches |
+| N2 | Match university length and dates to what the employer wants | both | **Medium**: CS rules of 16, 20 and 24 weeks at four universities, posting lengths, IIUM study | none found in two searches |
 | N3 | Prove practical skill without work experience | both | **Medium**: employer survey, posting requirements | Kabel (company projects) |
 | N4 | Know whether the work is real and in the field | students | **Medium-low**: IIUM study, not CS | Glassdoor, thinly |
 | N5 | Find CS internships without checking many sites | students | **Low**: many sites exist; no evidence that this hurts | JobStreet, Hiredly, MyNext, SuperJobs and others |
@@ -129,7 +129,7 @@ Ruled out:
 | # | Feature | What the student gets | Need | Difference | Can we build it |
 |---|---|---|---|---|---|
 | F3 | **Job evidence table** | choose 3 real jobs; each is split into must-have skills, results to deliver, and my proof; nice-to-haves stay apart; repeated requirements stand out; one biggest gap becomes a plan for the next one to two months | N3 | **medium**: Teal and Huntr match keywords for one posting; no tool seen in two searches compares several postings by proof of work. A US career centre teaches a similar exercise by hand ([VCU](https://careers.vcu.edu/applying-and-interviewing/preparing-to-apply/gap-analysis/)) | spike S2 |
-| F1 | **University fit** | choose university and programme; each saved job shows fits, too short or not stated; a countdown says when to start applying | N2 | **strong**: none found | spike S3 |
+| F1 | **University fit** | choose university and programme; each saved job shows how many weeks it is over or under the faculty's minimum, once the student confirms both lengths; a countdown says when to start applying | N2 | **strong**: none found | yes, with the student confirming (S3) |
 
 Only these 3 jobs need the full posting text, pasted by the student. Mass applications need only the basic record.
 
@@ -148,13 +148,13 @@ Each spike answers one question with throwaway code and follows the team-prototy
 | # | Question | Serves | Passes when | If it fails | State |
 |---|---|---|---|---|---|
 | S1 | Can we get enough current Malaysian CS internships from sources whose rules allow it? | F5 | at least 50 open postings from at least 2 permitted sources | hand-curated list or employers post | **failed**: 16 of 50 ([INT-08](https://github.com/Arshi117/internow/pull/7)); F5 dropped |
-| S2 | Can posting text be split correctly into must-have skills, results to deliver and nice-to-haves, with length and allowance read or marked "not stated"? | F3, F4, F2 | at least 9 of 10 correct on about 20 postings with answers written beforehand, and no invented requirement | the student fills the table with guidance | **close, but failed** with plain rules: 95% of lines right, two of three columns under 90% ([INT-09](https://github.com/Arshi117/internow/pull/8)). Proposed: rules sort first, the student corrects |
-| S3 | Do the CS rules of 5 universities fit one simple structure, and can a posting be judged against them? | F1 | all 5 fit, each with an official source, and 20 postings are judged correctly | show each university's page without judging | next |
+| S2 | Can posting text be split correctly into must-have skills, results to deliver and nice-to-haves, with length and allowance read or marked "not stated"? | F3, F4, F2 | at least 9 of 10 correct on about 20 postings with answers written beforehand, and no invented requirement | the student fills the table with guidance | **close, but failed** with plain rules: 95% of lines right, two of three columns under 90% ([INT-09](https://github.com/Arshi117/internow/pull/8)). Rules sort first, the student corrects (Arshi117, 2026-12-23) |
+| S3 | Do the CS rules of 5 universities fit one simple structure, and can a posting be judged against them? | F1 | all 5 fit, each with an official source, and 20 postings are judged correctly | show each university's page without judging | **failed** as an automatic verdict: 4 of 5 universities publish a length, 68 of 80 verdicts right, 9 of 22 CS postings state a length ([INT-10](https://github.com/Arshi117/internow/pull/9)). Proposed: the student confirms both lengths, the site compares |
 | S4 | Are generated interview questions good enough to practise with? | F7 | proposed only if F7 is chosen | use F8 | not needed now |
 | S5 | Can confirmation emails and LinkedIn's export be turned into correct records, without catching unrelated mail? | F6 | at least 9 of 10 correct on 20 real records, about half from company sites | save button and entry by hand | waiting for real samples |
 
 - S5 waits because nobody on the team has confirmation emails yet (Arshi117, 2026-12-22). Invented emails would only test our own guesses. Real ones stay off the public repo.
-- Early signal, S3: UTM, UPM and APU publish their CS lengths openly (20, 24 and 16 weeks).
+- S3 lengths: UM 24 weeks, UPM 24, UTM 20, APU 16; none found for MMU's computing faculty.
 
 ## Later: check demand with students
 
@@ -170,7 +170,7 @@ Not possible now. Until it is, treat the feature order as a guess. Cheapest firs
 
 ## Open questions
 
-1. Which 5 universities go first in S3?
+1. Does F1 work by the student confirming the two lengths, as S3 proposes?
 2. Which focus comes first if time is short: a simple record by hand with the evidence table, or automatic recording?
 
 ## Sample
