@@ -12,3 +12,7 @@ Claim a new ID with `python3 scripts/task_id.py claim --title … --slug …` ([
 | INT-05 | Project phases, research first | `claude/int-05-project-phases` | Arshi117 | 2026-12-16 | done |
 | INT-06 | Product research: Malaysian CS internship market | `claude/int-06-market-research` | Arshi117 | 2026-12-17 | in progress |
 | INT-07 | Doc frontmatter standard | `claude/int-07-doc-frontmatter` | Arshi117 | 2026-12-22 | done |
+| INT-08 | Spike S1: permitted sources of CS internships | `claude/int-08-spike-s1-sources` | Arshi117 | 2026-12-22 | in progress |
+| INT-09 | Spike S2: job evidence table from posting text | `claude/int-09-spike-s2-evidence-table` | Arshi117 | 2026-12-22 | in progress |
+| INT-10 | Spike S3: university internship rules against real postings | `claude/int-10-spike-s3-university-fit` | Arshi117 | 2026-12-23 | in progress |
+| INT-11 | Spike S4: interview practice with the student's own AI | `claude/int-11-spike-s4-interview-practice` | Arshi117 | 2026-12-23 | in progress |
