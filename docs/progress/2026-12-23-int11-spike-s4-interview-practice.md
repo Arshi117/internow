@@ -29,7 +29,7 @@ topics: [spike, interview-practice, ai-feedback]
 ## Evidence / checks
 
 - `python3 scripts/check.py`: all checks pass (2026-12-23).
-- Test page, tried in a browser with made-up replies and scores: 96 chats listed (44, 26, 26), answers hidden until the key points are written, the key freezes, scoring shows no product name, and pass, fail, unfinished and control results come out as the contract says. Exporting and importing a file through the buttons was not tried.
+- Test page, tried in a browser with made-up replies and scores: 96 chats listed (44, 26, 26), answers hidden until the key points are written, the key freezes, scoring shows no product name, and pass, fail, unfinished and control results come out as the contract says. An exported file imports back unchanged.
 - Not checked: whether a member agrees with what the answers were written to be; that is step 1 of the run.
 
 ## Still open
