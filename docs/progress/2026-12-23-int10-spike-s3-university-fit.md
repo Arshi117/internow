@@ -18,6 +18,7 @@ topics: [spike, university-fit, postings]
 ## Decisions
 
 - Arshi117, 2026-12-23, "可以，开始做 S3", answering whether to run S3 with UM, UTM, UPM, APU and MMU.
+- Arshi117, 2026-12-23, F1 is dropped: "记录他们实习时长是为什么？" and "我感觉没必要呀".
 
 ## Problems met
 
@@ -36,8 +37,7 @@ topics: [spike, university-fit, postings]
 
 ## Still open
 
-- Arshi117 decides how F1 works: student confirms the lengths, or rules and links only.
-- MMU's length: someone who studies there could tell us, with the document it comes from.
+None. F1 is dropped, so MMU's length no longer needs an answer.
 
 ## Next step
 

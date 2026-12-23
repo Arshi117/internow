@@ -68,6 +68,8 @@ MMU's engineering faculty publishes 12 weeks for its own students ([2024 guideli
 
 ### What this means for F1
 
+**F1 was dropped after this result (Arshi117, 2026-12-23).** The points below apply only if it comes back.
+
 - **The student confirms two numbers, the site does the sum.** Once: how many weeks their faculty requires, filled in for them where we have an official source and linked to it. Per saved job: the length the company offers, filled in from the posting when it states one. This works for MMU and for every university we never looked up.
 - **Do not show a verdict from an unconfirmed length.** One wrong `fits` could cost a student a semester.
 - **Show the gap in weeks, not only a verdict.** All 7 `asks for longer` results at UM and at UPM come from 6 months being 26 weeks against 24. The student needs to see "2 weeks longer", not a warning.
