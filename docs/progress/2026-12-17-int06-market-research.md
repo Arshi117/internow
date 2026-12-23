@@ -50,12 +50,12 @@ topics: [research, internship, needs]
 - `python3 scripts/check.py`: all checks pass on v2 (2026-12-22).
 - `python3 scripts/check.py`: all checks pass on v3 (2026-12-22).
 - `python3 scripts/check.py`: all checks pass on v4 (2026-12-22).
-- Not run: interviews (postponed) and spike S5; S1 ran as INT-08, S2 as INT-09 and S3 as INT-10; S4 was prepared as INT-11 and cancelled.
+- Not run: interviews (postponed); S1 ran as INT-08, S2 as INT-09, S3 as INT-10 and S5 as INT-12; S4 was prepared as INT-11 and cancelled.
 
 ## Still open
 
 - Team reads the research draft; Arshi117 approves it.
-- S5 once someone has real confirmation emails.
+- Reading application emails with AI, once a provider is chosen; S5 showed that plain rules are not enough.
 - Demand is not checked with students; postponed until the team can.
 - Two unchecked platforms: NodeFlair, GradMalaysia.
 
