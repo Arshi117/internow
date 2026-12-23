@@ -13,7 +13,7 @@ topics: [spike, application-record, email, linkedin]
 
 - Wrote the contract: [S5: application records from emails and LinkedIn's export](../architecture/prototype/2026-12-23-application-import.md).
 - LinkedIn's file: read correctly in all 10 layouts tried; 16 of 16 checks pass.
-- Emails: samples found and frozen by checksum; the reading rules are not finished and nothing has been scored.
+- Emails: plain rules read 10 of 16 real platform emails and 44 of 49 written company emails right; both miss their pass marks. Verdict: refutes.
 - `.gitignore`: `prototype/` became `/prototype/`, the same change as in INT-08 to INT-11.
 
 ## Decisions
@@ -26,20 +26,27 @@ topics: [spike, application-record, email, linkedin]
   - Status: solved for platform emails, open for company sites.
   - How it was solved: an open-source tracker publishes 16 real JobStreet and LinkedIn emails with the personal details replaced by their owner. No public real sample from company sites was used; a public repository with one person's own mailbox was found and left alone, because it is not de-identified.
 - Problem: the step that writes and tries the email rules was stopped by a safety check of the agent's tool.
-  - Status: open.
-  - How it was solved: not worked around; the LinkedIn part was done first.
+  - Status: solved.
+  - How it was solved: the LinkedIn part was done first; Arshi117 then allowed that one command.
+- Problem: the first contract said that only one counted sample had been seen, but the case names and one case of set B had been read too.
+  - Status: solved.
+  - How it was solved: corrected in the contract before scoring; the result says that the score of set B can be too high.
+- Problem: the scoring program used another name for the status "applied" than set B does.
+  - Status: solved.
+  - How it was solved: matched the name and scored the same frozen rules again (39 became 44 of 49); both numbers are in the result.
 
 ## Evidence / checks
 
 - LinkedIn's file: 16 of 16 checks (2026-12-23).
 - `python3 scripts/check.py`: all checks pass (2026-12-23).
-- Not run: email sets A and B, a real LinkedIn file from a member, receiving forwarded mail.
+- Emails, rules frozen before the answers were opened: set A 10 of 16, also when forwarded; set B 44 of 49; no wrong "rejected", "interview" or "offer" (2026-12-23).
+- Not run: a real LinkedIn file from a member, receiving forwarded mail, reading by AI.
 
 ## Still open
 
-- Email sets A and B.
+- Whether AI reads the emails well enough; it needs a provider first. The same 65 samples can be used again, but they are no longer unseen.
 - A real LinkedIn file, if a member has applied through LinkedIn and is willing to try their own on their own computer.
 
 ## Next step
 
-Finish and freeze the email rules, then score sets A and B once.
+Arshi117 reads the result and decides whether email reading waits for the AI provider. The task is done when Arshi117 says so.

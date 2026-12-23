@@ -1,6 +1,6 @@
 ---
 type: experiment
-status: not tested
+status: refutes
 date: 2026-12-23
 task: INT-12
 scope: Whether forwarded emails and LinkedIn's export can be turned into correct application records with plain rules
@@ -67,7 +67,17 @@ Nobody on the team has application emails yet, so the samples are public ones. T
 
 ## Result
 
-**Not finished.** Set C has run and passes; the email sets A and B have not run, so there is no verdict yet.
+**Verdict: refutes.** Plain rules are not good enough for emails. LinkedIn's file passes and can be built on its own.
+
+| Set | Pass mark | Result | |
+|---|---|---|---|
+| A. Real platform emails, as sent | 15 of 16 | 10 of 16 | missed |
+| A. The same, forwarded by hand | 15 of 16 | 10 of 16 | missed |
+| B. Written company emails | 90% | 44 of 49 (89.8%) | missed |
+| C. LinkedIn's file | all | all | passed |
+| Wrong "rejected", "interview" or "offer" | 0 in A, at most 2 in B | 0 and 0 | passed |
+
+What this decides, as the contract says: the LinkedIn import needs no AI. For emails, the AI that F7 already needs reads the email and the student confirms before anything is saved. Reading by AI has not been tested.
 
 ### C. LinkedIn's file: passes
 
@@ -79,6 +89,25 @@ Nobody on the team has application emails yet, so the samples are public ones. T
 - Not covered: a real file from a member. The rows were invented, and the same agent wrote the reader and the checks.
 - The file only says that the student applied. It has no later status.
 
-### A and B. Emails
+### A. Real platform emails: missed
 
-Not run yet.
+- All 8 unrelated emails were ignored. Of the 8 about an application, 2 were read right.
+- 5 of the 6 failures are JobStreet emails of kinds the practice set did not have: "viewed your application", "the job has closed", and one summary that lists several jobs. The rules saved nonsense for them: role "jobstreet", company "Hi Jane Doe" (the replaced name).
+- The sixth is LinkedIn's confirmation: company right, role missing, because the real email has extra links between the lines that the written samples did not have.
+- So the hypothesis was wrong for platforms: they do not have one fixed layout each. A rule works only for a kind of email that somebody has already seen.
+- The rules could now be extended to pass these 16, but that would only show that they fit emails already read. It was not done.
+- Two of the emails say that a job has closed. The other project counts these as "rejected", and so does the score. The email itself says that the employer still has the application and may reply, so our product should not show "rejected" for it. These two failed on company and role in any case.
+- Control, status only: 10 of 16.
+
+### B. Written company emails: just missed
+
+- 44 of 49. No unrelated mail was saved (12 of 12 ignored), and all 5 misses were emails that the rules ignored, not wrong records: 3 test invitations, 1 rejection and 1 interview.
+- The score can be too high, because part of this set had been seen (see Samples), and the emails are invented.
+- The scoring program first counted 39 of 49, because the other project calls the status "received" and ours "applied". The name was matched and the same frozen rules were scored again; the rules did not change.
+- Control, status only: 24 of 49.
+
+### What the result does not cover
+
+- Whether AI reads these emails better. This needs a provider, which the team has not chosen.
+- Real emails from company sites, JobStreet Malaysia, and emails in Malay or Chinese.
+- Receiving forwarded mail. Gmail sends a verification message to the new address before it forwards anything, and its filter can forward only chosen mail ([Google](https://support.google.com/mail/answer/10957?hl=en)); the product would have to handle that message.
