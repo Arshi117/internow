@@ -97,7 +97,7 @@ No change to the prompt, the answers or the key after the first chat. A better p
 
 The test page `kit.html` holds the chats, copy buttons and score forms. It works offline and keeps everything in the browser; it is experiment code, so it is not in this repo. Ask the task author for the file.
 
-1. **Key** (two members): fill in and check the key, then freeze it. Send the exported file to the task author.
+1. **Key** (two members): fill in and check the key, then send the exported file to the task author for step 4 above. Freeze it after that and export it for everyone.
 2. **Run** (one member per product): turn off memory or use a temporary chat, keep the default model, and leave web search off if it can be switched off. Follow the steps for each chat, and paste the whole reply into the page. Note the model name shown. Type no real personal data, also when the product asks for it.
 3. **Score:** import the others' files, score replies you did not run.
 4. **Result:** the page counts each measure against the pass marks.
