@@ -130,6 +130,11 @@ Ruled out:
 |---|---|---|---|---|---|
 | F3 | **Job evidence table** | choose 3 real jobs; each is split into must-have skills, results to deliver, and my proof; nice-to-haves stay apart; repeated requirements stand out; one biggest gap becomes a plan for the next one to two months | N3 | **medium**: Teal and Huntr match keywords for one posting; no tool seen in two searches compares several postings by proof of work. A US career centre teaches a similar exercise by hand ([VCU](https://careers.vcu.edu/applying-and-interviewing/preparing-to-apply/gap-analysis/)) | spike S2 |
 
+| F11 | **Proof library**, part of F3 | a project is written up once (what I did, link) and reused in every table | N3 | small: Teal keeps a career profile that it reuses for resumes ([Teal](https://www.tealhq.com/teal-4)) | no spike |
+| F7 | **Interview self-check**, part of F3 | for one gap: a practice question built from the requirement and the student's proof, and a short list to check their own answer against | N7 | small: no AI judges the answer, so a wrong fact is not caught | no spike |
+
+F7 was first planned as practice with the student's own AI, using a prompt we prepare. That needed spike S4, because AI feedback can present a wrong answer as right. Arshi117 chose the self-check list without the test (2026-12-23). Still to decide in phase 2: the wording of the questions and the list.
+
 Only these 3 jobs need the full posting text, pasted by the student. Mass applications need only the basic record.
 
 ### Dropped
@@ -139,7 +144,7 @@ Only these 3 jobs need the full posting text, pasted by the student. Mass applic
 
 ### Later, not in the focus
 
-F7 practice interview, F8 question bank, F9 resume check, F10 intern reviews, F11 project showcase. F11 could later hold the proof used in F3.
+F7 with AI feedback (only after S4 is run), F8 question bank, F9 resume check, F10 intern reviews, F11 as a public project showcase.
 
 ## Feasibility spikes
 
@@ -150,7 +155,7 @@ Each spike answers one question with throwaway code and follows the team-prototy
 | S1 | Can we get enough current Malaysian CS internships from sources whose rules allow it? | F5 | at least 50 open postings from at least 2 permitted sources | hand-curated list or employers post | **failed**: 16 of 50 ([INT-08](https://github.com/Arshi117/internow/pull/7)); F5 dropped |
 | S2 | Can posting text be split correctly into must-have skills, results to deliver and nice-to-haves, with length and allowance read or marked "not stated"? | F3, F4, F2 | at least 9 of 10 correct on about 20 postings with answers written beforehand, and no invented requirement | the student fills the table with guidance | **close, but failed** with plain rules: 95% of lines right, two of three columns under 90% ([INT-09](https://github.com/Arshi117/internow/pull/8)). Rules sort first, the student corrects (Arshi117, 2026-12-23) |
 | S3 | Do the CS rules of 5 universities fit one simple structure, and can a posting be judged against them? | F1 | all 5 fit, each with an official source, and 20 postings are judged correctly | show each university's page without judging | **failed** as an automatic verdict: 4 of 5 universities publish a length, 68 of 80 verdicts right, 9 of 22 CS postings state a length ([INT-10](https://github.com/Arshi117/internow/pull/9)). F1 dropped |
-| S4 | Are generated interview questions good enough to practise with? | F7 | proposed only if F7 is chosen | use F8 | not needed now |
+| S4 | Do free AI chat products judge entry-level answers well enough to practise with, given our prompt? | F7 with AI feedback | at least 2 of 3 products pass, and none of their replies presents a wrong answer as right | a question and a self-check list | **cancelled before the run** ([INT-11](https://github.com/Arshi117/internow/pull/10)): F7 takes the self-check list (Arshi117, 2026-12-23) |
 | S5 | Can confirmation emails and LinkedIn's export be turned into correct records, without catching unrelated mail? | F6 | at least 9 of 10 correct on 20 real records, about half from company sites | save button and entry by hand | waiting for real samples |
 
 - S5 waits because nobody on the team has confirmation emails yet (Arshi117, 2026-12-22). Invented emails would only test our own guesses. Real ones stay off the public repo.
