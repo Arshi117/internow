@@ -19,6 +19,7 @@ topics: [spike, application-record, email, linkedin]
 ## Decisions
 
 - Arshi117, 2026-12-23, test forwarded emails and the LinkedIn import now: "先用spike测一下" and "测".
+- Arshi117, 2026-12-24, the first version has entry by hand and the LinkedIn import; forwarded emails wait until AI has been tested on them: "可以，就这样定", answering that proposal.
 
 ## Problems met
 
@@ -49,4 +50,4 @@ topics: [spike, application-record, email, linkedin]
 
 ## Next step
 
-Arshi117 reads the result and decides whether email reading waits for the AI provider. The task is done when Arshi117 says so.
+None in this task; it is done when Arshi117 says so. Reading emails with AI becomes its own test once a provider is chosen.
