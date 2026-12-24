@@ -1,6 +1,6 @@
 ---
 type: progress
-status: in progress
+status: done
 date: 2026-12-24
 task: INT-14
 scope: Replace the team skills with Arshi117's current personal versions and add team-build-core
@@ -23,6 +23,7 @@ topics: [skills, rules]
 ## Decisions
 
 - Arshi117, 2026-12-24, on replacing the team skills' text with the personal versions, kept in the repo under the `team-` prefix: "那就按你说的，用我的个人版替换 team 版".
+- Arshi117, 2026-12-24, sign-off and merge: "完成，合并".
 
 ## Problems met
 
@@ -47,4 +48,4 @@ topics: [skills, rules]
 
 ## Next step
 
-- Arshi117 reviews the pull request and says whether the task is done.
+- INT-13 merges `origin/main` and continues intent doc v1 with the new team-clarify-intent.
