@@ -17,3 +17,5 @@ Claim a new ID with `python3 scripts/task_id.py claim --title … --slug …` ([
 | INT-10 | Spike S3: university internship rules against real postings | `claude/int-10-spike-s3-university-fit` | Arshi117 | 2026-12-23 | in progress |
 | INT-11 | Spike S4: interview practice with the student's own AI | `claude/int-11-spike-s4-interview-practice` | Arshi117 | 2026-12-23 | in progress |
 | INT-12 | Spike S5: application records from emails and LinkedIn's export | `claude/int-12-spike-s5-application-import` | Arshi117 | 2026-12-23 | in progress |
+| INT-13 | Intent doc v1 | `claude/int-13-intent-v1` | Arshi117 | 2026-12-24 | in progress |
+| INT-14 | Team skills from the personal originals | `claude/int-14-skills-refresh` | Arshi117 | 2026-12-24 | done |

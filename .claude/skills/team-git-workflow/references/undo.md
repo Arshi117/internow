@@ -10,7 +10,7 @@ Read at flow step 2 of SKILL.md. Pick the first row that fits; rows lower down l
 | a merge was wrong | `git revert -m 1 <merge commit>` | adds a reverse commit |
 | a whole task branch went wrong, not merged | do not merge it; ask before deleting the branch | nothing lost |
 | changes to set aside for a moment | `git stash push -m "<why>"` | recoverable with `git stash pop` |
-| move a branch back and drop later commits | `git reset --hard <commit>` | **loses commits**: decider's word first; make a backup branch first |
+| move a branch back and drop later commits | `git reset --hard <commit>` | **loses commits**: owner's word first; make a backup branch first |
 
 ## Before a risky step
 
@@ -18,7 +18,7 @@ Read at flow step 2 of SKILL.md. Pick the first row that fits; rows lower down l
 git branch backup/<date>-<what> HEAD     # a name that keeps the current state reachable
 ```
 
-A backup branch is local and costs nothing; it lets any reset be reversed. Delete it later only on the decider's word.
+A backup branch is local and costs nothing; it lets any reset be reversed. Delete it later only on the owner's word.
 
 ## Finding lost work
 
