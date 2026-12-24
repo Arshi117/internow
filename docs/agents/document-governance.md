@@ -50,7 +50,8 @@ supersedes: 2026-11-30-product-v1.md
 - `scope`: one line saying what it decides or records. `topics`: at least one short lowercase word.
 - `supersedes`: the document it replaces, if any. `superseded_by`: required once `status` is `superseded`. Both are paths relative to the document's folder.
 - A progress record's first heading is `# <task> · <title as in the task index>`.
-- When a later document changes part of an accepted one without replacing it, the accepted text is not edited and its status stays; add one quoted line right under its frontmatter: `> <task> (<date>): <what changed>; see <link to the document that now holds it>.`
+- A confirmed intent doc or approved product doc is never edited, apart from its status: any change, however small, is a new version, a new file with the whole content, and the old file only gets its superseded mark (source: the personal skills adopted in INT-14).
+- When a later document changes part of an accepted architecture document or experiment conclusion without replacing it, the accepted text is not edited and its status stays; add one quoted line right under its frontmatter: `> <task> (<date>): <what changed>; see <link to the document that now holds it>.`
 - Add no other required key unless it protects a decision or hand-off fact that commits, checks and existing docs do not.
 
 ### Public or private
@@ -78,7 +79,9 @@ Everything in this repo is written in English: rules, docs, skills, code, commit
 3. If the project profile disagrees with the repo, trust the repo, fix the profile in the same task and mention the drift in the progress record.
 4. If a recorded decision (a confirmed R-item or a decision record) would be contradicted, ask its decider first ([team.md](team.md)).
 
-## Requirement IDs
+## ID letters
+
+R- requirements, P- product decisions, A- architecture decisions. Hard gates, screens, actions and flows have no letter yet: the decider picks one when the first is written, and it is recorded here.
 
 Requirement items use stable IDs `R-01`, `R-02`, … Never renumber or reuse an ID; mark a dropped item as dropped instead of deleting it. Confirmation needs the decider's words ([team.md](team.md)). Two branches can add items to the same doc at once: the pull request merged second renumbers its own new items before merging; items already on `main` are never renumbered. The same holds for P- and A-IDs.
 

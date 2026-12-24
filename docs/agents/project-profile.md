@@ -30,7 +30,7 @@ Shown with `python3`; substitute the Python command above.
 
 ## Conventions
 - language: owned by [document-governance.md](document-governance.md); commits, branches and pull requests: owned by [planning.md](planning.md); base branch `main`
-- team skills: source `.claude/skills/team-*/` (Claude Code), exact copy `.agents/skills/team-*/` (Codex); adapted from Arshi117's personal skills in INT-02 (source: repo tree)
+- team skills: source `.claude/skills/team-*/` (Claude Code), exact copy `.agents/skills/team-*/` (Codex); copied from Arshi117's personal skills, last in INT-14 ([team.md](team.md), Tools)
 
 ## Delivery
 - remote: `origin` = https://github.com/Arshi117/internow, public, `main` tracks `origin/main` (source: created with gh, 2026-12-16, INT-01)
@@ -40,7 +40,7 @@ Shown with `python3`; substitute the Python command above.
 - license, CI, release, deploy: none yet (source: repo tree 2026-12-16)
 
 ## Skill applicability
-- Main path, using the team skills: team-clarify-intent → team-product-design → team-system-architecture (team-prototype for what only an experiment can settle). Small changes skip them.
+- Main path, using the team skills: team-clarify-intent → team-product-design (product doc, then finished mocks when there is an interface) → team-system-architecture → team-build-core (team-prototype for what only an experiment can settle). Small changes skip them.
 
 ## Unknowns
 - What exactly to build: no intent doc yet (source: INT-01)
