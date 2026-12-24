@@ -1,8 +1,8 @@
-State: draft
+State: approved (Arshi117, 2026-12-24)
 
 # Malaysia CS internship market: needs first (desk research v4)
 
-Task: INT-06. First written 2026-12-17, reworked 2026-12-22, S3 result added 2026-12-23. Method: desk research from public web sources only; no student or employer has been interviewed yet. Every finding cites its source; a claim with no source is marked **Hypothesis**.
+Task: INT-06. First written 2026-12-17, reworked 2026-12-22, S3 result added 2026-12-23, S5 result and the first version's ways in added 2026-12-24. Method: desk research from public web sources only; no student or employer has been interviewed yet. Every finding cites its source; a claim with no source is marked **Hypothesis**.
 
 ## Question and order of work
 

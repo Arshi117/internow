@@ -1,7 +1,7 @@
 ---
 type: progress
-status: in progress
-date: 2026-12-17
+status: done
+date: 2026-12-24
 task: INT-06
 scope: Desk research on what Malaysian CS students and employers need around internships
 topics: [research, internship, needs]
@@ -12,12 +12,13 @@ topics: [research, internship, needs]
 ## What was done
 
 - Desk research (public web sources) on the Malaysian internship market for computer-science students: university industrial-training rules, allowance rules including the 1:3 Internship Policy, existing platforms, interview-question sources, student pain points, legal risks.
-- Draft research doc: [2026-12-17-malaysia-cs-internship-market.md](../research/2026-12-17-malaysia-cs-internship-market.md) (`State: draft`), with a gap hypothesis, a validation plan and open questions for phase 2.
+- Research doc: [2026-12-17-malaysia-cs-internship-market.md](../research/2026-12-17-malaysia-cs-internship-market.md) (approved 2026-12-24), first written with a gap hypothesis, a validation plan and open questions for phase 2.
 - 2026-12-22, v2 of the same draft: reordered to needs, then candidate features, then feasibility spikes. Added employer demand (1:3 policy, 11 sampled postings), student-side evidence, eight needs ranked by evidence, two competitors missed in v1 (Kabel, SuperJobs), interview questions with a pass threshold, and three spike questions. The v1 gap hypothesis is withdrawn as a conclusion.
 - Merged `origin/main` and added this record's frontmatter (INT-07).
 - 2026-12-22, v3 of the same draft: interviews postponed; twelve candidate features (F1 to F12) with what sets each apart, a proposed first version, and four spikes with pass conditions (S1 to S4). Checked the CS training length at UTM, UPM and APU from their own documents; added the SheCodes job board as a competitor.
 - 2026-12-22, v4 of the same draft: features regrouped around the two focuses Arshi117 chose; job list and employer posting dropped after S1; allowance and posting check folded into the application record; ways to record applications compared, with LinkedIn's, BOSS Zhipin's and Google's own rules; LinkedIn's tracker, Simplify, Teal and Huntr added as competitors; spike S5 added.
 - 2026-12-23: S3 result (INT-10) added to v4; UM's 24 weeks now comes from its computing faculty. F1 (university fit) and the length field then dropped.
+- 2026-12-24: S5 result (INT-12) added; the first version records applications by hand and from LinkedIn's file.
 - 2026-12-23: proof library (F11) and interview practice with AI inside the website (F7) added; S4 by hand (INT-11) cancelled.
 
 ## Decisions
@@ -35,6 +36,7 @@ topics: [research, internship, needs]
 - Arshi117, 2026-12-23, no S4 run by hand: "不测，只做自查清单". This was first recorded as "no AI"; Arshi117 corrected it the same day: "我们准备的题目当然要接ai，然后这些题目当然ai要判断对不对".
 - Arshi117, 2026-12-23, who pays for the AI: "那我们目前先默认由我们付费吧，等后期用户群体变大，我们再改成由用户自己付费".
 - Arshi117, 2026-12-24, the first version records applications by hand and from LinkedIn's file; forwarded emails wait until AI has been tested on them: "可以，就这样定", answering that proposal.
+- Arshi117, 2026-12-24, the research is approved and INT-06 is done: "调研完成".
 
 ## Problems met
 
@@ -51,11 +53,12 @@ topics: [research, internship, needs]
 - `python3 scripts/check.py`: all checks pass on v2 (2026-12-22).
 - `python3 scripts/check.py`: all checks pass on v3 (2026-12-22).
 - `python3 scripts/check.py`: all checks pass on v4 (2026-12-22).
+- `python3 scripts/check.py`: all checks pass on the approved version (2026-12-24).
 - Not run: interviews (postponed); S1 ran as INT-08, S2 as INT-09, S3 as INT-10 and S5 as INT-12; S4 was prepared as INT-11 and cancelled.
 
 ## Still open
 
-- Team reads the research draft; Arshi117 approves it.
+- The other members have not commented on the research yet; comments are input for phase 2.
 - Reading application emails with AI, once a provider is chosen; S5 showed that plain rules are not enough.
 - Demand is not checked with students; postponed until the team can.
 - Two unchecked platforms: NodeFlair, GradMalaysia.
