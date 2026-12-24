@@ -1,14 +1,14 @@
 # Compiling the confirmed intent into a prompt
 
-Read at flow step 10 of SKILL.md, only after the decider has confirmed the items the prompt covers.
+Read at flow step 10 of SKILL.md, only after the owner has confirmed the items the prompt covers.
 
 ## Output order
 
-Always in this order. The final prompt goes last, in its own code block, so the decider can copy it without the commentary:
+Always in this order. The final prompt goes last, in its own code block, so the owner can copy it without the commentary:
 
 1. Understanding and notes
 2. Assumptions
-3. Decisions still needed from the decider (at most 3)
+3. Decisions still needed from the owner (at most 3)
 4. Evaluation
 5. Final prompt
 
@@ -29,7 +29,7 @@ Small tasks can be a few plain lines; add headings only for large ones. Save the
 
 ## Permission boundary
 
-The most dangerous drift is a prompt that quietly grants more than the decider approved ("finish the feature and fix the database while you're at it"). End every execution prompt with:
+The most dangerous drift is a prompt that quietly grants more than the owner approved ("finish the feature and fix the database while you're at it"). End every execution prompt with:
 
 ```
 Permission boundary:
