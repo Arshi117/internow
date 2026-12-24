@@ -34,6 +34,7 @@ topics: [research, internship, needs]
 - Arshi117, 2026-12-23, first version holds the application record, the evidence table and a proof library: "可以，开始准备 S4", answering that proposal.
 - Arshi117, 2026-12-23, no S4 run by hand: "不测，只做自查清单". This was first recorded as "no AI"; Arshi117 corrected it the same day: "我们准备的题目当然要接ai，然后这些题目当然ai要判断对不对".
 - Arshi117, 2026-12-23, who pays for the AI: "那我们目前先默认由我们付费吧，等后期用户群体变大，我们再改成由用户自己付费".
+- Arshi117, 2026-12-24, the first version records applications by hand and from LinkedIn's file; forwarded emails wait until AI has been tested on them: "可以，就这样定", answering that proposal.
 
 ## Problems met
 

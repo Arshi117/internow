@@ -104,18 +104,18 @@ IDs are kept from v3, so older notes still point to the right feature.
 
 | # | Feature | What the student gets | Need | Difference | Can we build it |
 |---|---|---|---|---|---|
-| F6 | **Application record** | one list of every application: company, role, date, platform, status, resume version | N6 | weak alone: Simplify, Teal and Huntr track applications | spike S5 |
+| F6 | **Application record** | one list of every application: company, role, date, platform, status, resume version | N6 | weak alone: Simplify, Teal and Huntr track applications | yes by hand and from LinkedIn's file (S5) |
 | F4 | **Posting check**, now part of F6 | when a full posting is saved: allowance and tasks it does not state, with questions to ask the company | N4 | small addition | spike S2 |
 | F2 | **Allowance**, now one field of F6 | the amount the posting states, or "not stated", to compare offers | N1 | none: the posting already shows it | spike S2 |
 
-How an application gets in, least effort first:
+How an application gets in. The first version has entry by hand and the LinkedIn file (Arshi117, 2026-12-24):
 
-| Way in | Covers | Student does |
-|---|---|---|
-| Forwarded confirmation emails | platforms and company sites that send one | sets one forwarding rule |
-| LinkedIn's own data export | older applications made on LinkedIn: date, company, title, link ([LinkedIn](https://www.linkedin.com/help/linkedin/answer/50191)) | downloads and uploads one file |
-| Save button or phone share | company sites that send no email | one tap |
-| By hand | everything else | types company and role |
+| Way in | Covers | Student does | When |
+|---|---|---|---|
+| Forwarded confirmation emails | platforms and company sites that send one | sets one forwarding rule | later: needs AI to read them, to be tested once a provider is chosen (S5) |
+| LinkedIn's own data export | older applications made on LinkedIn: date, company, title, link ([LinkedIn](https://www.linkedin.com/help/linkedin/answer/50191)) | downloads and uploads one file; later status changes stay by hand | first version |
+| Save button or phone share | company sites that send no email | one tap | not decided |
+| By hand | everything else | types company and role | first version |
 
 Ruled out:
 
@@ -183,7 +183,7 @@ Not possible now. Until it is, treat the feature order as a guess. Cheapest firs
 
 ## Open questions
 
-1. Which focus comes first if time is short: a simple record by hand with the evidence table, or automatic recording?
+None now. The last one, which focus comes first, was answered on 2026-12-24: a simple record (by hand and from LinkedIn's file) with the evidence table; reading emails comes later.
 
 ## Sample
 
