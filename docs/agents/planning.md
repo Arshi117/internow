@@ -10,9 +10,9 @@ The project moves through these phases in order. Each phase is one or more tasks
 |---|---|---|---|
 | 1. Product research: market, competitors, target users, the problem worth solving | `docs/research/` | none | the team has read the findings |
 | 2. Requirements | `docs/intent/`, R-items | team-clarify-intent | the decider confirms the R-items |
-| 3. Product decisions: promise, non-goals, screens and their states | `docs/product/`, P-items | team-product-design | the decider approves |
+| 3. Product decisions: promise, non-goals, screens and their states; then, with an interface, finished mocks of every screen and state | `docs/product/`, P-items; the mocks' place is set by the task that first makes them | team-product-design | the decider approves the document and calls the mocks final |
 | 4. Architecture: platform, framework, data, services, modules | `docs/architecture/`, A-items | team-system-architecture | the decider approves |
-| 5. Scaffold and build: set up the accepted stack, add its checks to `scripts/check.py`, then one feature per task | code, progress records | none | checks pass and the author says done |
+| 5. Scaffold and build: set up the accepted stack, add its checks to `scripts/check.py`, then one feature per task | code, progress records | team-build-core | checks pass and the author says done |
 | 6. Verify: evidence that features work as the requirements say | `docs/evidence/` | none | evidence covers the requirements |
 
 - A question only an experiment can settle, in any phase, goes to team-prototype first; its conclusion goes in `docs/architecture/`.

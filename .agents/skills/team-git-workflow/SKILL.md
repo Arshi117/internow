@@ -1,22 +1,20 @@
 ---
 name: team-git-workflow
-description: "Team version of git-workflow for this repo; here use it instead of git-workflow. Use when undoing or rolling back work, recovering lost changes, finding which branches or worktrees are not merged, merging a finished branch, or cleaning up branches and worktrees (回滚, 撤销, 退回上一版, 改坏了, 找回丢的改动, 哪些分支没合并, 合并分支, 清理 worktree). Looks before acting (status, log, branches, worktrees), picks the narrowest undo that keeps unrelated work, prefers revert and restore over reset, notes how to undo the undo, and asks before anything that rewrites history, deletes, or reaches a remote. Not for claiming task IDs or making ordinary commits (follow the repo's planning rules) or for creating a new repo (this one already exists)."
+description: "Team version of git-workflow; use it here instead. Use when undoing or rolling back work, recovering lost changes, finding which branches or worktrees are not merged, merging a finished branch, or cleaning up branches and worktrees (回滚, 撤销, 退回上一版, 改坏了, 找回丢的改动, 哪些分支没合并, 合并分支, 清理 worktree). Looks before acting (status, log, branches, worktrees), picks the narrowest undo that keeps unrelated work, prefers revert and restore over reset, notes how to undo the undo, and asks before anything that rewrites history, deletes, or reaches a remote. Not for claiming task IDs or making ordinary commits (follow the repo's planning rules)."
 ---
 
 # Git Workflow
-
-Team version for this repo, adapted from a member's personal skill (INT-02). **Decider** means the member who decides the item at hand as `docs/agents/team.md` says (today: the task's author); **requester** means the member working with you in this session. A decision counts only when recorded as team.md says.
 
 Git is the agent's safety net: every commit is a save point. This skill uses it to go back precisely (only the part that went wrong), to find work that seems lost, and to merge and clean up without losing anything.
 
 ## Inputs and outputs
 
-- **Inputs**: what the decider wants undone, found, merged or cleaned; the repo's git rules (planning doc: branches, worktrees, merge and push rules); the repository's current state.
-- **Outputs**: the change made, with commit IDs, and how to reverse it; or, for anything that needs the decider's word, the exact command and what it would lose, asked first.
+- **Inputs**: what the owner wants undone, found, merged or cleaned; the repo's git rules (planning doc: branches, worktrees, merge and push rules); the repository's current state.
+- **Outputs**: the change made, with commit IDs, and how to reverse it; or, for anything that needs the owner's word, the exact command and what it would lose, asked first.
 
 ## Precedence
 
-The requester's current request, within what `docs/agents/team.md` lets them decide > the repo's git rules > this skill. A shared main checkout stays on its branch: never switch it, reset it or clean it to do this skill's work.
+The owner's current request > the repo's git rules > this skill. A shared main checkout stays on its branch: never switch it, reset it or clean it to do this skill's work.
 
 ## Flow
 
@@ -25,10 +23,10 @@ The requester's current request, within what `docs/agents/team.md` lets them dec
 3. **Keep a way back.** Before any undo, note the current commit ID; before discarding uncommitted changes that are not yours, ask.
 4. **Recover.** Work that seems lost is usually in an unmerged branch, a worktree, the stash or `git reflog`. Look there before saying it is gone.
 5. **Merge.** Merge, do not rebase. Bring the target's latest commits into the branch first, run the project's check command after the merge, and stop and ask on a conflict outside the files the task owns. Push only as the repo's rules allow; otherwise ask.
-6. **Clean up.** List unmerged branches and worktrees with their last commit date and whether their work is merged. Delete a branch or remove a worktree only on the decider's word; removing a worktree deletes its folder.
+6. **Clean up.** List unmerged branches and worktrees with their last commit date and whether their work is merged. Delete a branch or remove a worktree only on the owner's word; removing a worktree deletes its folder.
 7. **Report**: what changed, the commit IDs, the checks run, and the command that reverses it.
 
-## Ask the decider first, every time
+## Ask the owner first, every time
 
 `git reset --hard`, `git rebase`, `git push --force`, `git branch -D`, `git clean`, `git worktree remove`, `git checkout -- .` or `git restore .` over changes that are not yours, deleting or rewriting a pushed commit, any push the repo's rules do not already allow, and adding or changing a remote. Say what each would lose.
 
@@ -40,4 +38,4 @@ The requester's current request, within what `docs/agents/team.md` lets them dec
 
 ## Done when
 
-The decider's request is done with nothing unrelated lost; every destructive step was approved first; the report gives commit IDs, checks and how to reverse it.
+The owner's request is done with nothing unrelated lost; every destructive step was approved first; the report gives commit IDs, checks and how to reverse it.
