@@ -96,10 +96,22 @@ Even with permission from both, what was seen puts no company at 5. Grab is clos
 As the contract says, **internow opens with what members and students contribute.** Recommended:
 
 1. Members enter their own interviews first and students add theirs, each checked before it is shown. This is the option already recommended in Q-22.
-2. Company pages may link to that company's page on Glassdoor or Taro. Nothing is copied, and linked reports do not count towards R-33.
+2. Company pages may add outside reports as links, and Reddit posts also through Reddit's own embed, picked by hand (table below). Nothing is copied, and these reports do not count towards R-33.
 3. AI-made questions remain an option, always marked as such (R-27) and never counted as reported.
 4. Keep NG-22 as it is: no source found here gives a reason to reopen it.
 5. Do not wait for permission or pay a data provider. Asking Taro or Glassdoor could be worth it later, but would not fill the pages at launch.
+
+### What a company page can show
+
+| Source | Full text on our page | Link | Counts towards R-33 |
+|---|---|---|---|
+| Members and students | yes, with their consent | not needed | yes |
+| Reddit | only inside Reddit's own [embed](https://redditinc.com/policies/embeds-terms), unaltered | yes | no |
+| Lowyat.NET | no: facts in our own words | yes | yes, once read and checked |
+| Glassdoor, Taro, Indeed, LeetCode, Blind and the other level C sites | no | yes | no |
+| Made by AI | yes, marked as such | none | no |
+
+Reddit embeds come with conditions: using one accepts Reddit's embed terms; a site that earns money needs Reddit's written approval (developer terms, 4.1); Reddit may crawl the pages that show embeds and may withdraw them at any time. An embed must not suggest that Reddit supports internow. A plain link has none of these conditions.
 
 For Q-25, the companies should follow from what members and their friends can report.
 

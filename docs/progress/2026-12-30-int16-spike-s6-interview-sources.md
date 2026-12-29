@@ -13,7 +13,7 @@ topics: [spike, interview-experiences, data-sources]
 
 - Wrote and committed the evidence contract before counting, then judged 15 sources from their public terms, robots.txt and prices.
 - Conclusion: [S6: lawful sources of interview experiences](../architecture/prototype/2026-12-29-interview-experience-sources.md). Verdict **refutes**: 1 usable experience; the mark was 5 companies with at least 5 each.
-- Recommendation for Q-22: open with what members and students contribute; link to other sites without copying; AI-made questions, marked as such, remain an option.
+- Recommendation for Q-22: open with what members and students contribute; add outside reports as links, or for Reddit its own embed, without copying; AI-made questions, marked as such, remain an option.
 - `.gitignore`: `prototype/` became `/prototype/`, the same change INT-08 made on its branch.
 
 ## Decisions
