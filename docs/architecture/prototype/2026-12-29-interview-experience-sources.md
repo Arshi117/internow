@@ -1,6 +1,6 @@
 ---
 type: experiment
-status: not tested
+status: refutes
 date: 2026-12-29
 task: INT-16
 scope: Which platforms lawfully let internow show interview experiences for CS internships in Malaysia, how, at what cost and how many
@@ -37,3 +37,83 @@ Written and committed before anything was counted.
 - **Real:** the terms, prices and experiences; they are the question.
 - **Fake:** nothing.
 - **Skipped:** an importer, screens, storage; sources behind an account or payment, beyond their public terms. They do not change whether lawful material exists today.
+
+## Result
+
+Run on 2026-12-29 and 2026-12-30. **Verdict: refutes.** All lawful sources together gave **1** usable experience, at 1 company. The mark was 5 companies with at least 5 each.
+
+Fifteen sources were judged. Every page below was read, or refused us, on 2026-12-29 or 2026-12-30.
+
+| # | Source | What its terms and robots.txt say | Level | Lawful method | We may keep | Price | Usable |
+|---|---|---|---|---|---|---|---|
+| 1 | Glassdoor | The site refused our request for its [terms](https://www.glassdoor.com/about/terms/) ("Humans only"). A search summary quotes older versions ([2017](https://www.glassdoor.com/about/terms-2017-10-03.htm), [2018](https://www.glassdoor.com/about/terms-2018-05-22.htm)) as forbidding scraping and copying without written permission | C | link only, or permission | link only | not published | 0 |
+| 2 | Indeed | [Terms](https://www.indeed.com/legal) (updated 2026-09-29), Site Rules: no access to data "by automated means or otherwise, without permission", no use for own commercial gain | C | link only, or permission | link only | not published | 0 |
+| 3 | Taro | Refused our requests for its [terms](https://www.jointaro.com/terms/) and robots.txt (browser check). No reuse licence seen in search results | C | link only, or permission | link only | not published | 0 |
+| 4 | LeetCode Discuss | [Terms](https://leetcode.com/terms/) strictly forbid crawling and scraping and claim all content | C | link only, or permission | link only | not published | 0 |
+| 5 | Blind | [robots.txt](https://www.teamblind.com/robots.txt) blocks AI crawlers, Claude's included; no terms found at the address tried | C | link only, or permission | link only | not published | 0 |
+| 6 | GeeksforGeeks | [Terms](https://www.geeksforgeeks.org/legal/terms-of-use/) (2023-06-02) forbid automated access; its [copyright page](https://www.geeksforgeeks.org/legal/copyright-information/) forbids use without written permission | C | link only, or permission | link only | not published | 0 |
+| 7 | Reddit | [robots.txt](https://www.reddit.com/robots.txt) blocks everyone. [Data API terms](https://redditinc.com/policies/data-api-terms) (revised 2026-07-20) let an app copy and display posts, only for its approved use; [developer terms](https://redditinc.com/policies/developer-terms) (revised 2026-03-24) require written approval for any business or monetized use | C today; account and approval needed | official API, once approved | text, while approved; deleted when access ends | fees at Reddit's discretion, no price list; [third-party reports](https://data365.co/blog/reddit-api-pricing) say free for approved non-commercial use, unconfirmed | 0, not collected |
+| 8 | Lowyat.NET forum | [Forum rules](https://forum.lowyat.net/index.php?act=boardrules) say nothing about crawling or reuse; [robots.txt](https://forum.lowyat.net/robots.txt) allows topic pages. Posts belong to their authors, who gave us no licence | B, weak | read topics slowly | facts and a link | free | **1** |
+| 9 | Stack Exchange | Documented [API](https://api.stackexchange.com/docs), no account needed for small use; it marks posts CC BY-SA. The terms page refused our request | A | API | text, with credit and the same licence | free | 0 |
+| 10 | DEV (dev.to) | [Terms](https://dev.to/terms): personal viewing only; no copying and no public display | C | link only, or the author's permission | link only | not published | 0, not searched on its own |
+| 11 | GitHub collections | [GitHub's terms](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service), section D.5: without a licence, others may only view and fork a public repo inside GitHub | A with a licence from the authors, otherwise C | the repo's licence | text, under that licence | free | 0 |
+| 12 | Open datasets made from Glassdoor (Kaggle, Hugging Face) | See "Open licences on copied text" below | C | none | nothing | free to download | 0 |
+| 13 | OpenWeb Ninja, Glassdoor data API | [Terms](https://www.openwebninja.com/terms) (2026-12-15) license its output only "to the extent of our rights" and leave the original source's terms and rights to the buyer | C for this content | none | nothing | [free for 100 requests a month, then USD 25, 75 or 150 a month](https://www.openwebninja.com/api/real-time-glassdoor-data) | 0, not collected |
+| 14 | Coresignal | Licensed company data; its [price page](https://coresignal.com/pricing/) does not mention interviews | C: no such content seen | none | nothing | from USD 49 a month | 0 |
+| 15 | Prosple Malaysia (students and graduates) | [General terms](https://prosple.com/general-terms), quoted in a search result: no use of its content for business purposes without permission | C | permission | link only | not published | 0 |
+
+"Link only" is our reading: none of the pages read forbids an ordinary link.
+
+### How the experiences were counted
+
+- **Lowyat.** 101 pages from 42 topics were fetched; topics came mostly from seven web searches limited to the forum. A script split them into about 7,000 posts and picked those that mention both an internship and an interview; the agent read what it picked.
+  - Counted: 1. [Motorola, Penang, software engineering intern, March 2011](https://forum.lowyat.net/topic/717709/all): phone interview; Java basics (data structures, inheritance, arrays) and the candidate's own projects.
+  - Not counted: Intel, 2010 (role not stated); HP, 2005 (role not stated); Shell, 2006, and Accenture, 2012 (not computing roles). Counting the first two would give 3 experiences at 3 companies, so the verdict does not depend on them.
+  - The biggest internship topic holds applicants' adverts, not experiences. Most topics date from 2005 to 2015.
+- **Stack Exchange.** A search for "malaysia intern interview" on 4 sites (The Workplace, Stack Overflow, Software Engineering, Academia) returned nothing.
+- **GitHub.** 15 repository searches and 1 code search found no collection about Malaysia. The 4 general internship collections checked have no licence; a search for "Malaysia" inside them found nothing, though GitHub's search does not seem to cover one of them (Interview-Diaries).
+- **Student communities.** Three web searches in English and one in Malay for blogs, university pages and local forums found no interview report. Groups on Facebook, WhatsApp, Telegram and Discord need an account and were not opened.
+
+### Seen, not usable
+
+From search results only; no page was opened. These are the least that exist, not totals.
+
+| Source | Reports by computing interns in Malaysia | Companies |
+|---|---|---|
+| Taro | 6 | Grab 3, Guidewire 1, Intel 1, Motorola 1 |
+| Glassdoor | 9 | B2BE, Grab, Hilti, iFAST, iMocha, Keysight, SeeSharp, Setel, Western Digital: 1 each |
+
+Even with permission from both, what was seen puts no company at 5. Grab is closest with 4, and some of its reports may be the same one on both sites.
+
+### Open licences on copied text
+
+- [Glassdoor Interview Experiences: 95 US Employers](https://www.kaggle.com/datasets/scrapifier/glassdoor-interview-experiences-top-us-employers) is offered as CC0 (public domain). Its own description says its 9,236 reports were collected from Glassdoor. The uploader cannot give away rights that belong to Glassdoor or the candidates, so it is **not usable**. It also covers US employers.
+- [glassdoor_reviews](https://huggingface.co/datasets/sohaibmalik/glassdoor_reviews) (Apache-2.0) and [Glassdoor Job Reviews](https://www.kaggle.com/datasets/davidgauthier/glassdoor-job-reviews) (CC BY-SA 4.0) have the same problem. They hold employee reviews, not interviews.
+- Paid scrapers do not solve this: they sell access, not the rights.
+
+## What this means for Q-22
+
+As the contract says, **internow opens with what members and students contribute.** Recommended:
+
+1. Members enter their own interviews first and students add theirs, each checked before it is shown. This is the option already recommended in Q-22.
+2. Company pages may link to that company's page on Glassdoor or Taro. Nothing is copied, and linked reports do not count towards R-33.
+3. AI-made questions remain an option, always marked as such (R-27) and never counted as reported.
+4. Keep NG-22 as it is: no source found here gives a reason to reopen it.
+5. Do not wait for permission or pay a data provider. Asking Taro or Glassdoor could be worth it later, but would not fill the pages at launch.
+
+For Q-25, the companies should follow from what members and their friends can report.
+
+## Limits
+
+- This is a reading of public terms, not legal advice. Whether facts taken from a forum post may be shown under Malaysian copyright and data protection law was not checked.
+- Glassdoor's, Taro's, Stack Exchange's and Prosple's current terms could not be read directly.
+- Reddit was not searched at all: it blocks our search tool too. Its number is unknown, not zero.
+- Long Lowyat topics were read only in part (often the first 500 posts), and the forum has no search open to us. More reports probably exist there, but the ones found are old and rarely name questions.
+- Not judged: Medium, NodeFlair, AmbitionBox, Levels.fyi, Cari, Facebook groups, LinkedIn, YouTube. The limit of 15 sources was reached.
+- No platform or person was asked for permission. No account was created and nothing was paid.
+- The count was made by the agent; no member has rechecked it.
+
+## Departures from the contract
+
+- Lowyat's forum rules sit under an address that its robots.txt disallows (`/index.php`). That page was opened once, to read the rules.
+- Applicants' adverts in Lowyat's biggest internship topic contain names and phone numbers. They were fetched before this was known, are only in the git-ignored folder, and nothing from them is used here.
