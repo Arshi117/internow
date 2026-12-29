@@ -1,6 +1,6 @@
 ---
 type: progress
-status: in progress
+status: done
 date: 2026-12-30
 task: INT-16
 scope: Spike S6, whether lawful sources hold enough interview experiences for CS internships in Malaysia
@@ -19,6 +19,8 @@ topics: [spike, interview-experiences, data-sources]
 ## Decisions
 
 - Arshi117, 2026-12-29: approved this task's prompt and starting it in its own session. Given in the INT-15 session and passed on in the prompt; the exact words are not in this session.
+- Arshi117, 2026-12-30, asking for the table and Reddit links: "做个表格吧，还有咱刚刚发现reddit可以直接加链接进去".
+- Arshi117, 2026-12-30, task done, which also approves merging [pull request 15](https://github.com/Arshi117/internow/pull/15): "INT-16 完成".
 
 ## Problems met
 
