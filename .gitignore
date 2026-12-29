@@ -44,4 +44,4 @@ tmp/
 .claude/worktrees/
 
 # Throwaway experiment code; only the conclusion goes into docs/
-prototype/
+/prototype/
