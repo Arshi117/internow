@@ -10,7 +10,7 @@ This records only the present, not history: it changes in a task's done step, re
 - Decision documents and progress records start with frontmatter ([document-governance.md](../agents/document-governance.md#frontmatter)); `scripts/check.py` enforces it, except for the five older progress records in its baseline.
 - Market research is approved: [Malaysia CS internship market](../research/2026-12-17-malaysia-cs-internship-market.md). No student has been interviewed, so demand is an assumption.
 - [Intent v2](../intent/2026-12-29-intent-v2.md) is confirmed (R-24 to R-38) and replaces v1: a website for interview preparation with question search, companies and roles, candidate experiences, a written mock interview with AI feedback, progress and resume-based questions. It opens only once AI feedback on knowledge questions has passed a test; anyone can create an account, and there is no trial. Application record, evidence table and proof library are deferred. Q-14 to Q-18 and Q-28 are open there; no AI service is chosen.
-- Spike S6 is done: lawful sources hold almost no interview experiences for Malaysian computing internships (1 found), ([conclusion](../architecture/prototype/2026-12-29-interview-experience-sources.md)). So v1 opens with AI-made role questions checked by members, links to outside reports, and students' contributions.
+- Spike S6 is done: lawful sources hold almost no interview experiences for Malaysian computing internships (1 found; [conclusion](../architecture/prototype/2026-12-29-interview-experience-sources.md)). So v1 opens with AI-made role questions checked by members, links to outside reports, and students' contributions.
 
 ## Waiting on
 
