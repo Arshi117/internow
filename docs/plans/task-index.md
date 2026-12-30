@@ -21,3 +21,4 @@ Claim a new ID with `python3 scripts/task_id.py claim --title … --slug …` ([
 | INT-14 | Team skills from the personal originals | `claude/int-14-skills-refresh` | Arshi117 | 2026-12-24 | done |
 | INT-15 | Intent doc v2: align with the feature table | `claude/int-15-intent-v2` | Arshi117 | 2026-12-29 | done |
 | INT-16 | Spike S6: lawful sources of interview experiences | `claude/int-16-spike-s6-interview-sources` | Arshi117 | 2026-12-29 | done |
+| INT-17 | Product doc v1: promise, screens and states | `claude/int-17-product-v1` | Arshi117 | 2026-12-30 | in progress |
