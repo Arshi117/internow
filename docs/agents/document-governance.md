@@ -81,7 +81,7 @@ Everything in this repo is written in English: rules, docs, skills, code, commit
 
 ## ID letters
 
-R- requirements, P- product decisions, A- architecture decisions. Hard gates, screens, actions and flows have no letter yet: the decider picks one when the first is written, and it is recorded here.
+R- requirements, P- product decisions, A- architecture decisions, SC- screens, H- hard gates (source: Arshi117, 2026-12-30, INT-17). Actions and flows have no letter yet: the decider picks one when the first is written, and it is recorded here.
 
 Requirement items use stable IDs `R-01`, `R-02`, … Never renumber or reuse an ID; mark a dropped item as dropped instead of deleting it. Confirmation needs the decider's words ([team.md](team.md)). Two branches can add items to the same doc at once: the pull request merged second renumbers its own new items before merging; items already on `main` are never renumbered. The same holds for P- and A-IDs.
 
